@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="zh-HK" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>港彩及賽馬量化運算系統 — 六合彩統計與香港賽馬評分網頁版</title>
+  <meta name="description" content="香港六合彩歷史數據統計選號與香港賽馬 8 維度 Benter Logit 量化勝率運算網頁版，內建真實 261 期攪珠紀錄及沙田全日 11 場排位數據。" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">量</div>
+        <div>
+          <h1>港彩及賽馬量化運算系統</h1>
+          <p class="brand-sub" id="global-status">載入數據庫中...</p>
+        </div>
+      </div>
+
+      <div class="top-controls">
+        <nav class="tab-group" role="tablist" aria-label="主要功能分頁">
+          <button id="tab-ms" role="tab" aria-selected="true" class="tab-btn active" onclick="switchTab('ms')">六合彩下期運算</button>
+          <button id="tab-hr" role="tab" aria-selected="false" class="tab-btn" onclick="switchTab('hr')">賽馬全數據運算</button>
+        </nav>
+        <button id="btn-update-all" class="btn btn-primary" onclick="updateAllData()" title="從馬會官方即時同步六合彩及最新賽事排位">一鍵更新數據</button>
+        <button id="btn-app-update" class="btn" onclick="openUpdaterModal()" title="程式版本與自我更新設定">v2.1.0</button>
+        <button id="theme-toggle" class="btn" onclick="toggleTheme()" title="切換深色 / 淺色主題">深色模式</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- =================================================================== -->
+    <!-- TAB 1: 六合彩下期運算                                                 -->
+    <!-- =================================================================== -->
+    <section id="view-ms" style="display:flex; flex-direction:column; gap:20px;">
+      <!-- Forecast Hero -->
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+              <h2 class="card-title" id="ms-title">下期六合彩量化精選</h2>
+              <span class="badge badge-primary tnum" id="ms-window-badge">261 期</span>
+            </div>
+            <p class="card-sub" id="ms-latest-bar">最新攪珠載入中...</p>
+          </div>
+          <div class="pill-bar">
+            <button class="btn btn-primary" onclick="rerollMarkSix()">重新蒙地卡羅抽樣</button>
+            <button class="btn" id="btn-copy-ms" onclick="copyMsTicket()">複製號碼</button>
+            <button class="btn" onclick="syncMarkSixOnline()" id="btn-sync-ms">網上同步最新期</button>
+            <a class="btn" href="/api/export/marksix.csv" download="marksix_history.csv">匯出 CSV</a>
+            <button class="btn" onclick="openModal('modal-add-draw')">+ 新增期數</button>
+          </div>
+        </div>
+
+        <!-- Strategy Bar -->
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:16px;">
+          <div class="pill-bar" id="ms-preset-bar">
+            <button data-p="ensemble" class="pill-btn active" onclick="applyMsPreset('ensemble')">綜合平衡 (Ensemble)</button>
+            <button data-p="hot" class="pill-btn" onclick="applyMsPreset('hot')">追熱勢頭</button>
+            <button data-p="cold" class="pill-btn" onclick="applyMsPreset('cold')">冷門回補</button>
+            <button data-p="markov" class="pill-btn" onclick="applyMsPreset('markov')">馬可夫轉移優先</button>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px; font-size:0.82rem;">
+            <label for="ms-window" class="text-muted">統計視窗</label>
+            <select id="ms-window" class="select" onchange="recomputeMs()">
+              <option value="999" selected>全部歷史紀錄</option>
+              <option value="120">近 120 期</option>
+              <option value="60">近 60 期</option>
+              <option value="30">近 30 期</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Balls + Coverage -->
+        <div class="grid-12">
+          <div class="col-7 subtle-box">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; font-size:0.82rem;">
+              <span class="text-muted" style="font-weight:700;">主力單式 6 正碼 + 1 特別號碼（經歷史結構濾網優化）</span>
+              <span id="ms-lock-tag" class="text-primary" style="font-weight:700;"></span>
+            </div>
+            <div id="ms-primary-row" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px;"></div>
+            <div id="ms-health-grid" style="display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); gap:8px; margin-top:16px; padding-top:12px; border-top:1px solid var(--border); font-size:0.8rem;"></div>
+          </div>
+
+          <div class="col-5 subtle-box" style="display:flex; flex-direction:column; gap:12px;">
+            <div style="display:flex; justify-content:space-between; font-size:0.82rem;">
+              <span class="text-muted" style="font-weight:700;">Top 8 複式 / 膽拖心水池</span>
+              <span class="text-muted">點擊查看詳情</span>
+            </div>
+            <div id="ms-pool8-row" style="display:flex; flex-wrap:wrap; gap:8px;"></div>
+            <div style="border-top:1px solid var(--border); padding-top:10px;">
+              <div class="text-muted" style="font-size:0.8rem; font-weight:700; margin-bottom:8px;">其餘 4 組蒙地卡羅覆蓋組合</div>
+              <div id="ms-alt-list" style="display:flex; flex-direction:column; gap:6px;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Weight Sliders -->
+        <details style="margin-top:16px; padding-top:12px; border-top:1px solid var(--border);" open>
+          <summary class="text-muted" style="font-size:0.82rem; font-weight:700; cursor:pointer;">自訂 4 維度選號權重（即時重算）</summary>
+          <div class="grid-4" style="margin-top:12px; font-size:0.82rem;">
+            <label>
+              <div style="display:flex; justify-content:space-between;"><span>近期指數熱度 (EWMA)</span><strong class="mono" id="w-ewma-lbl">30%</strong></div>
+              <input id="w-ewma" type="range" min="0" max="100" value="30" oninput="onMsWeightInput()" />
+            </label>
+            <label>
+              <div style="display:flex; justify-content:space-between;"><span>遺漏回歸 (Overdue)</span><strong class="mono" id="w-over-lbl">25%</strong></div>
+              <input id="w-over" type="range" min="0" max="100" value="25" oninput="onMsWeightInput()" />
+            </label>
+            <label>
+              <div style="display:flex; justify-content:space-between;"><span>馬可夫轉移 (上期關聯)</span><strong class="mono" id="w-mark-lbl">25%</strong></div>
+              <input id="w-mark" type="range" min="0" max="100" value="25" oninput="onMsWeightInput()" />
+            </label>
+            <label>
+              <div style="display:flex; justify-content:space-between;"><span>同現親和度</span><strong class="mono" id="w-aff-lbl">20%</strong></div>
+              <input id="w-aff" type="range" min="0" max="100" value="20" oninput="onMsWeightInput()" />
+            </label>
+          </div>
+        </details>
+      </div>
+
+      <!-- Heatmap + Inspector + Cost Calc + Backtest -->
+      <div class="grid-12">
+        <div class="col-8 card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">1–49 號碼熱力矩陣</h3>
+              <p class="card-sub">點擊任何號碼查看診斷、鎖定心水膽或排除 · G = 當前遺漏期數</p>
+            </div>
+            <button class="btn btn-sm" onclick="clearMsLocks()">重設膽/排除</button>
+          </div>
+          <div id="ms-heatmap" class="heatmap-grid"></div>
+        </div>
+
+        <div class="col-4" style="display:flex; flex-direction:column; gap:16px;">
+          <div class="card" id="ms-inspector"></div>
+
+          <!-- Mark Six Wheeling / Ticket Cost Calculator -->
+          <div class="card">
+            <h3 class="card-title" style="margin-bottom:10px;">複式 / 膽拖注數及成本計算機</h3>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; font-size:0.82rem; margin-bottom:10px;">
+              <label>膽碼數 (0=複式)<input id="calc-banker" type="number" min="0" max="5" value="0" class="input" style="width:100%; margin-top:4px;" oninput="renderTicketCost()" /></label>
+              <label>選號/配腳總數<input id="calc-legs" type="number" min="6" max="15" value="8" class="input" style="width:100%; margin-top:4px;" oninput="renderTicketCost()" /></label>
+            </div>
+            <div id="calc-cost-out" class="subtle-box" style="font-size:0.82rem;"></div>
+          </div>
+
+          <!-- Backtest Card -->
+          <div class="card">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+              <h3 class="card-title">滾動回測驗證 (無未來洩漏)</h3>
+              <button class="btn btn-sm btn-primary" onclick="runMsBacktest()">重跑 50 期</button>
+            </div>
+            <div id="ms-backtest-box" style="display:grid; grid-template-columns:1fr 1fr; gap:8px; font-size:0.82rem;"></div>
+            <p class="text-muted" style="font-size:0.78rem; margin:10px 0 0; padding-top:10px; border-top:1px solid var(--border);">
+              <strong>數學透明聲明：</strong>每期六合彩為獨立隨機攪珠（頭獎機率 1 / 13,983,816），任何算法均不能保證中獎。此回測如實展示模型與隨機期望（0.735 碼）嘅對比。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Charts -->
+      <div class="grid-12">
+        <div class="col-7 card">
+          <div class="card-header" style="margin-bottom:10px; padding-bottom:10px;">
+            <h3 class="card-title">1–49 號開出頻率 vs 理論平均線</h3>
+            <span class="badge tnum" id="ms-freq-label"></span>
+          </div>
+          <div id="ms-freq-svg" style="width:100%; overflow-x:auto;"></div>
+        </div>
+        <div class="col-5 card">
+          <h3 class="card-title" style="margin-bottom:12px;">最熱 / 最冷遺漏排行 (Top 8)</h3>
+          <div id="ms-hotcold" class="grid-2"></div>
+        </div>
+      </div>
+
+      <!-- History Table -->
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">歷史攪珠紀錄庫 (2025–2026)</h3>
+            <p class="card-sub" id="ms-hist-meta"></p>
+          </div>
+          <input id="ms-search" class="input" type="text" placeholder="搜尋期數、日期或號碼..." oninput="renderMsHistory()" style="width:220px;" />
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>期數</th>
+                <th>日期</th>
+                <th>開獎號碼 + 特別號</th>
+                <th class="num-right">和值</th>
+                <th class="num-right">奇:偶</th>
+              </tr>
+            </thead>
+            <tbody id="ms-hist-tbody"></tbody>
+          </table>
+        </div>
+        <div style="margin-top:12px; display:flex; justify-content:center;">
+          <button id="ms-more-btn" class="btn" onclick="loadMoreMsHistory()">顯示更多歷史期數</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 2: 賽馬全數據運算                                                 -->
+    <!-- =================================================================== -->
+    <section id="view-hr" class="hidden" style="display:flex; flex-direction:column; gap:20px;">
+      <!-- Full-Card Best Bets & Race Strip -->
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+              <h2 class="card-title" id="hr-meeting-title">載入最新賽事排位中...</h2>
+              <span class="badge badge-gold" id="hr-meeting-badge">馬會官方實時數據</span>
+            </div>
+            <p class="card-sub">Benter 8 維度基本面 × 馬會即時賠率融合模型（自動剔除退出馬、自動計算 EV% 與信心評級）</p>
+          </div>
+          <div class="pill-bar">
+            <button class="btn btn-primary" id="btn-sync-odds" onclick="syncOddsOnline()">刷新馬會即時賠率</button>
+            <button class="btn" id="btn-sync-hr" onclick="syncRacesOnline()">更新賽事排位</button>
+            <button class="btn" onclick="rerollRaces()">重跑 5,000 場模擬</button>
+            <button class="btn" onclick="openModal('modal-custom-race')">+ 自訂/貼上新賽事</button>
+          </div>
+        </div>
+
+        <div id="hr-best-bets" class="grid-3" style="margin-bottom:16px;"></div>
+
+        <div style="border-top:1px solid var(--border); padding-top:12px;">
+          <div class="text-muted" style="font-size:0.8rem; font-weight:700; margin-bottom:8px;">快速切換場次（點擊各場查看完整排位運算）</div>
+          <div id="hr-race-strip" class="race-strip"></div>
+        </div>
+      </div>
+
+      <!-- Selected Race Hero + Podium + Pools -->
+      <div class="card">
+        <div class="card-header">
+          <div id="hr-race-meta"></div>
+          <div class="pill-bar" id="hr-preset-bar">
+            <button data-p="balanced" class="pill-btn active" onclick="applyHrPreset('balanced')">均衡量化</button>
+            <button data-p="speed" class="pill-btn" onclick="applyHrPreset('speed')">近績速度派</button>
+            <button data-p="connections" class="pill-btn" onclick="applyHrPreset('connections')">騎練檔位派</button>
+            <button data-p="sprint" class="pill-btn" onclick="applyHrPreset('sprint')">泥地/短途特化</button>
+          </div>
+        </div>
+
+        <div id="hr-podium" class="grid-3" style="margin-bottom:16px;"></div>
+
+        <div class="grid-2">
+          <div class="subtle-box">
+            <div style="display:flex; justify-content:space-between; font-size:0.82rem; font-weight:700; margin-bottom:8px;">
+              <span>連贏 (Q) / 位置 Q 最佳配搭</span>
+              <span class="text-muted" style="font-weight:400;">5,000 次模擬</span>
+            </div>
+            <div id="hr-q-list" class="grid-2" style="gap:8px;"></div>
+          </div>
+          <div class="subtle-box">
+            <div style="display:flex; justify-content:space-between; font-size:0.82rem; font-weight:700; margin-bottom:8px;">
+              <span>三重彩 / 單 T 膽拖建議</span>
+              <span class="text-muted" style="font-weight:400;">前 4 強馬覆蓋</span>
+            </div>
+            <div id="hr-t-list" style="display:flex; flex-direction:column; gap:6px; font-size:0.82rem;"></div>
+          </div>
+        </div>
+
+        <!-- 8 Factor Sliders -->
+        <details style="margin-top:16px; padding-top:12px; border-top:1px solid var(--border);">
+          <summary class="text-muted" style="font-size:0.82rem; font-weight:700; cursor:pointer;">展開自訂 8 維度評分權重（即時重算全場）</summary>
+          <div class="grid-4" style="margin-top:12px; font-size:0.82rem;">
+            <label><div style="display:flex;justify-content:space-between;"><span>近績走勢</span><strong class="mono" id="hw-form-l">26%</strong></div><input id="hw-form" type="range" min="0" max="60" value="26" oninput="onHrWeightInput()" /></label>
+            <label><div style="display:flex;justify-content:space-between;"><span>同程速度時間</span><strong class="mono" id="hw-speed-l">16%</strong></div><input id="hw-speed" type="range" min="0" max="60" value="16" oninput="onHrWeightInput()" /></label>
+            <label><div style="display:flex;justify-content:space-between;"><span>騎師實力</span><strong class="mono" id="hw-jockey-l">15%</strong></div><input id="hw-jockey" type="range" min="0" max="60" value="15" oninput="onHrWeightInput()" /></label>
+            <label><div style="display:flex;justify-content:space-between;"><span>練馬師實力</span><strong class="mono" id="hw-trainer-l">12%</strong></div><input id="hw-trainer" type="range" min="0" max="60" value="12" oninput="onHrWeightInput()" /></label>
+            <label><div style="display:flex;justify-content:space-between;"><span>評分負磅效率</span><strong class="mono" id="hw-handicap-l">11%</strong></div><input id="hw-handicap" type="range" min="0" max="60" value="11" oninput="onHrWeightInput()" /></label>
+            <label><div style="display:flex;justify-content:space-between;"><span>官方三季檔位</span><strong class="mono" id="hw-draw-l">10%</strong></div><input id="hw-draw" type="range" min="0" max="60" value="10" oninput="onHrWeightInput()" /></label>
+            <label><div style="display:flex;justify-content:space-between;"><span>體能/休息/體重</span><strong class="mono" id="hw-fitness-l">6%</strong></div><input id="hw-fitness" type="range" min="0" max="40" value="6" oninput="onHrWeightInput()" /></label>
+            <label><div style="display:flex;justify-content:space-between;"><span>王牌/首次配備</span><strong class="mono" id="hw-intent-l">4%</strong></div><input id="hw-intent" type="range" min="0" max="40" value="4" oninput="onHrWeightInput()" /></label>
+          </div>
+        </details>
+      </div>
+
+      <!-- Full Racecard Table -->
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">全場排位量化評分表（點擊任何馬匹看 8 維度拆解）</h3>
+            <p class="card-sub">最右欄輸入馬會即時獨贏賠率 → 即時計算正期望值 (EV%) 與 1/4 Kelly 建議注碼</p>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px; font-size:0.82rem;">
+            <span class="text-muted">排序</span>
+            <select id="hr-sort" class="select" onchange="renderSelectedRace()">
+              <option value="winProb" selected>模型勝率（高→低）</option>
+              <option value="no">馬號（1–14）</option>
+              <option value="form">近績狀態</option>
+              <option value="speed">同程速度</option>
+              <option value="ev">價值 EV（已填賠率）</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" style="min-width:860px;">
+            <thead>
+              <tr>
+                <th>排名</th>
+                <th>馬號 / 馬名</th>
+                <th>6次近績 (最新在左)</th>
+                <th>騎師 / 練馬師</th>
+                <th class="num-center">檔位</th>
+                <th class="num-right">評分 / 實磅</th>
+                <th class="num-right">同程最佳</th>
+                <th class="num-right">綜合分</th>
+                <th class="num-right">勝率 / 上名率</th>
+                <th class="num-right">公平賠率</th>
+                <th class="num-right">即時賠率 &amp; EV</th>
+              </tr>
+            </thead>
+            <tbody id="hr-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Horse Breakdown + Draw Chart -->
+      <div class="grid-12">
+        <div class="col-6 card" id="hr-detail-card"></div>
+        <div class="col-6 card">
+          <div class="card-header" style="padding-bottom:10px; margin-bottom:10px;">
+            <h3 class="card-title" id="hr-draw-title">官方近三季檔位優勢</h3>
+            <span class="badge tnum" id="hr-draw-fav"></span>
+          </div>
+          <div id="hr-draw-svg" style="width:100%; overflow-x:auto;"></div>
+        </div>
+      </div>
+
+      <!-- Multi-Race All-Up (過關) Calculator -->
+      <div class="card">
+        <div class="card-header" style="padding-bottom:10px; margin-bottom:12px;">
+          <div>
+            <h3 class="card-title">全日過關 (All-Up) 命中率與預期回報計算機</h3>
+            <p class="card-sub">勾選 2–4 場嘅第 1 心水馬，即時計算獨贏過關及位置過關嘅聯合機率與參考倍數</p>
+          </div>
+          <button class="btn btn-sm" onclick="selectTop3Parlay()">一鍵選取全日 3 大重心</button>
+        </div>
+        <div id="hr-parlay-picker" class="pill-bar" style="margin-bottom:12px;"></div>
+        <div id="hr-parlay-out" class="subtle-box"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal: Add Mark Six Draw -->
+  <div id="modal-add-draw" class="modal-backdrop hidden" onclick="if(event.target===this) closeModal('modal-add-draw')">
+    <div class="modal-box">
+      <div class="card-header" style="padding-bottom:10px; margin-bottom:14px;">
+        <h3 class="card-title">新增最新一期六合彩（自動儲存至伺服器）</h3>
+        <button class="btn btn-sm" onclick="closeModal('modal-add-draw')">關閉</button>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:12px; font-size:0.84rem;">
+        <div class="grid-2">
+          <label>期數 (例: 26/128)<input id="in-draw-id" class="input" style="width:100%;margin-top:4px;" value="26/128" /></label>
+          <label>攪珠日期<input id="in-draw-date" type="date" class="input" style="width:100%;margin-top:4px;" value="2026-12-05" /></label>
+        </div>
+        <label>6 個正碼（以逗號或空格分隔，1–49 不重複）
+          <input id="in-draw-nums" class="input" style="width:100%;margin-top:4px;" placeholder="例: 7, 11, 17, 28, 31, 34" />
+        </label>
+        <label>特別號碼 (1–49)
+          <input id="in-draw-sp" type="number" min="1" max="49" class="input" style="width:100%;margin-top:4px;" placeholder="例: 4" />
+        </label>
+        <p id="in-draw-err" class="text-danger hidden" style="margin:0;"></p>
+        <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:4px;">
+          <button class="btn" onclick="closeModal('modal-add-draw')">取消</button>
+          <button class="btn btn-primary" onclick="submitAddDraw()">儲存並即時重算</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Add Custom Race -->
+  <div id="modal-custom-race" class="modal-backdrop hidden" onclick="if(event.target===this) closeModal('modal-custom-race')">
+    <div class="modal-box" style="max-width:660px;">
+      <div class="card-header" style="padding-bottom:10px; margin-bottom:14px;">
+        <h3 class="card-title">自訂 / 貼上新賽事排位表（自動儲存至伺服器）</h3>
+        <button class="btn btn-sm" onclick="closeModal('modal-custom-race')">關閉</button>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:12px; font-size:0.84rem;">
+        <div class="grid-4">
+          <label>賽事名稱<input id="cr-name" class="input" style="width:100%;margin-top:4px;" value="跑馬地夜賽讓賽" /></label>
+          <label>場地途程
+            <select id="cr-drawkey" class="select" style="width:100%;margin-top:4px;">
+              <option value="TURF_C3_1200">草地 1200米</option>
+              <option value="TURF_C3_1400">草地 1400米</option>
+              <option value="TURF_C3_1000">草地 1000米</option>
+              <option value="AWT_1200">全天候 1200米</option>
+              <option value="AWT_1650">全天候 1650米</option>
+            </select>
+          </label>
+          <label>班次
+            <select id="cr-class" class="select" style="width:100%;margin-top:4px;">
+              <option value="2">第二班</option><option value="3">第三班</option><option value="4" selected>第四班</option><option value="5">第五班</option>
+            </select>
+          </label>
+          <label>標準時間(秒)<input id="cr-std" type="number" step="0.05" value="69.25" class="input" style="width:100%;margin-top:4px;" /></label>
+        </div>
+        <label>每行一匹馬（逗號分隔）：馬號,馬名,近績,負磅,騎師,檔位,練馬師,評分,最佳時間,配備
+          <textarea id="cr-lines" rows="7" class="textarea mono" style="width:100%;margin-top:4px;">1,金鑽貴人,1/2/1/3,135,潘頓,4,文家良,60,1.08.50,B
+2,浪漫勇士,2/1/4/2,132,何澤堯,2,沈集成,57,1.08.75,TT
+3,嘉應高昇,1/1/2/1,130,艾兆禮,6,大衛希斯,55,1.08.35,B1
+4,錶之銀河,4/3/5/2,126,周俊樂,8,伍鵬志,51,1.09.10,CP
+5,幸運神駒,7/8/6/9,122,田泰安,11,方嘉柏,47,1.09.60,
+6,精算謀略,3/5/2/4,120,巴度,3,蔡約翰,45,1.08.95,TT</textarea>
+        </label>
+        <p id="cr-err" class="text-danger hidden" style="margin:0;"></p>
+        <div style="display:flex; justify-content:flex-end; gap:8px;">
+          <button class="btn" onclick="closeModal('modal-custom-race')">取消</button>
+          <button class="btn btn-primary" onclick="submitCustomRace()">儲存並即時運算</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: App & Data Self-Updater -->
+  <div id="modal-updater" class="modal-backdrop hidden" onclick="if(event.target===this) closeModal('modal-updater')">
+    <div class="modal-box" style="max-width:560px;">
+      <div class="card-header" style="padding-bottom:10px; margin-bottom:14px;">
+        <div>
+          <h3 class="card-title">自動更新及版本管理</h3>
+          <p class="card-sub" id="upd-runtime-info">目前版本 v2.0.0</p>
+        </div>
+        <button class="btn btn-sm" onclick="closeModal('modal-updater')">關閉</button>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:14px; font-size:0.84rem;">
+        <div class="subtle-box" style="display:flex; flex-direction:column; gap:8px;">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <strong>1. 馬會實時數據自動更新（六合彩 + 排位表 + 騎練榜 + 檔位）</strong>
+            <button class="btn btn-sm btn-primary" id="btn-upd-data-modal" onclick="updateAllData()">立即同步全部</button>
+          </div>
+          <label style="display:flex; align-items:center; gap:8px; cursor:pointer;">
+            <input type="checkbox" id="cfg-auto-start" onchange="saveUpdaterConfig()" />
+            <span>每次啟動程式時自動於背景更新最新六合彩及排位表</span>
+          </label>
+          <div class="text-muted" id="upd-data-status" style="font-size:0.78rem;">上次數據同步：未記錄</div>
+        </div>
+
+        <div class="subtle-box" style="display:flex; flex-direction:column; gap:10px;">
+          <strong>2. 程式版本自我更新 (.exe Self-Update)</strong>
+          <label>更新清單網址 (version.json — 支援 Google Drive 分享連結或 GitHub Raw URL)
+            <input id="cfg-update-url" class="input mono" style="width:100%; margin-top:4px;" placeholder="例: https://drive.google.com/file/d/XXXX/view 或 https://.../version.json" />
+          </label>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-sm" onclick="saveUpdaterConfig()">儲存設定</button>
+            <button class="btn btn-sm btn-primary" id="btn-check-app-upd" onclick="checkAppUpdate()">檢查程式新版本</button>
+            <button class="btn btn-sm btn-primary hidden" id="btn-do-self-upd" onclick="triggerSelfUpdate()">立即下載並更新 .exe</button>
+          </div>
+          <div id="upd-app-result" class="text-muted" style="font-size:0.8rem;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

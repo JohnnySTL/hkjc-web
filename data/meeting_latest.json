@@ -1,0 +1,4787 @@
+{
+  "meetingDate": "2026-12-23",
+  "venue": "跑馬地",
+  "venueCode": "HV",
+  "dayOfWeek": "星期三",
+  "seasonStatsAsOf": "2026-12-22",
+  "updatedAt": "2026-12-22 18:36:03 HKT",
+  "oddsUpdatedAt": "2026-12-22 18:36:03 HKT",
+  "jockeyStats": {
+    "潘頓": {
+      "en": "Z Purton",
+      "w": 53,
+      "p2": 29,
+      "p3": 28,
+      "runs": 224,
+      "stakes": 104003135
+    },
+    "周俊樂": {
+      "en": "C L Chau",
+      "w": 24,
+      "p2": 15,
+      "p3": 12,
+      "runs": 192,
+      "stakes": 33406485
+    },
+    "何澤堯": {
+      "en": "C Y Ho",
+      "w": 20,
+      "p2": 21,
+      "p3": 22,
+      "runs": 197,
+      "stakes": 30282710
+    },
+    "袁幸堯": {
+      "en": "H Y Yuen",
+      "w": 20,
+      "p2": 16,
+      "p3": 13,
+      "runs": 177,
+      "stakes": 25400275
+    },
+    "艾兆禮": {
+      "en": "A Atzeni",
+      "w": 21,
+      "p2": 19,
+      "p3": 19,
+      "runs": 235,
+      "stakes": 42891425
+    },
+    "巴度": {
+      "en": "A Badel",
+      "w": 18,
+      "p2": 11,
+      "p3": 18,
+      "runs": 172,
+      "stakes": 27012950
+    },
+    "梁家俊": {
+      "en": "K C Leung",
+      "w": 14,
+      "p2": 18,
+      "p3": 14,
+      "runs": 200,
+      "stakes": 35787825
+    },
+    "奧爾民": {
+      "en": "J Orman",
+      "w": 13,
+      "p2": 14,
+      "p3": 14,
+      "runs": 173,
+      "stakes": 19532450
+    },
+    "黃智弘": {
+      "en": "E C W Wong",
+      "w": 13,
+      "p2": 6,
+      "p3": 1,
+      "runs": 103,
+      "stakes": 14478800
+    },
+    "田泰安": {
+      "en": "K Teetan",
+      "w": 12,
+      "p2": 23,
+      "p3": 23,
+      "runs": 204,
+      "stakes": 28833250
+    },
+    "霍宏聲": {
+      "en": "L Ferraris",
+      "w": 9,
+      "p2": 9,
+      "p3": 19,
+      "runs": 145,
+      "stakes": 18166900
+    },
+    "艾道拿": {
+      "en": "B Avdulla",
+      "w": 11,
+      "p2": 16,
+      "p3": 12,
+      "runs": 153,
+      "stakes": 27423625
+    },
+    "潘明輝": {
+      "en": "M F Poon",
+      "w": 8,
+      "p2": 17,
+      "p3": 15,
+      "runs": 176,
+      "stakes": 17274825
+    },
+    "班德禮": {
+      "en": "H Bentley",
+      "w": 6,
+      "p2": 7,
+      "p3": 9,
+      "runs": 143,
+      "stakes": 12740075
+    },
+    "楊明綸": {
+      "en": "M L Yeung",
+      "w": 7,
+      "p2": 8,
+      "p3": 13,
+      "runs": 164,
+      "stakes": 10939825
+    },
+    "蔡明紹": {
+      "en": "M Chadwick",
+      "w": 8,
+      "p2": 9,
+      "p3": 5,
+      "runs": 133,
+      "stakes": 12975325
+    },
+    "鍾易禮": {
+      "en": "Y L Chung",
+      "w": 4,
+      "p2": 8,
+      "p3": 6,
+      "runs": 92,
+      "stakes": 7394575
+    },
+    "麥文堅": {
+      "en": "D B McMonagle",
+      "w": 10,
+      "p2": 8,
+      "p3": 2,
+      "runs": 65,
+      "stakes": 15338810
+    },
+    "巫顯東": {
+      "en": "H T Mo",
+      "w": 4,
+      "p2": 2,
+      "p3": 3,
+      "runs": 82,
+      "stakes": 4472450
+    },
+    "希威森": {
+      "en": "L Hewitson",
+      "w": 3,
+      "p2": 5,
+      "p3": 13,
+      "runs": 130,
+      "stakes": 7486050
+    },
+    "金誠剛": {
+      "en": "R Kingscote",
+      "w": 2,
+      "p2": 6,
+      "p3": 10,
+      "runs": 138,
+      "stakes": 5556775
+    },
+    "黃寶妮": {
+      "en": "P N Wong",
+      "w": 1,
+      "p2": 8,
+      "p3": 8,
+      "runs": 108,
+      "stakes": 5537250
+    },
+    "布文": {
+      "en": "H Bowman",
+      "w": 1,
+      "p2": 1,
+      "p3": 0,
+      "runs": 7,
+      "stakes": 897400
+    },
+    "奧璇璧": {
+      "en": "S Osborne",
+      "w": 0,
+      "p2": 4,
+      "p3": 2,
+      "runs": 58,
+      "stakes": 3005130
+    },
+    "杜苑欣": {
+      "en": "H Doyle",
+      "w": 4,
+      "p2": 4,
+      "p3": 4,
+      "runs": 43,
+      "stakes": 4494275,
+      "guestPriorWin": 0.115,
+      "guestPriorPlace": 0.3
+    },
+    "紀仁安": {
+      "en": "M Guyon",
+      "w": 2,
+      "p2": 1,
+      "p3": 3,
+      "runs": 30,
+      "stakes": 6852650,
+      "guestPriorWin": 0.125,
+      "guestPriorPlace": 0.32
+    },
+    "黎應揚": {
+      "en": "R Ryan",
+      "w": 2,
+      "p2": 2,
+      "p3": 2,
+      "runs": 33,
+      "stakes": 3044725,
+      "guestPriorWin": 0.115,
+      "guestPriorPlace": 0.3
+    },
+    "麥道朗": {
+      "w": 3,
+      "p2": 2,
+      "p3": 3,
+      "runs": 20,
+      "stakes": 28223890
+    },
+    "莫雷拉": {
+      "w": 1,
+      "p2": 2,
+      "p3": 0,
+      "runs": 15,
+      "stakes": 8771440
+    },
+    "巴米高": {
+      "w": 1,
+      "p2": 1,
+      "p3": 1,
+      "runs": 11,
+      "stakes": 4428090
+    },
+    "布宜學": {
+      "w": 0,
+      "p2": 2,
+      "p3": 0,
+      "runs": 5,
+      "stakes": 3145320
+    },
+    "李慕華": {
+      "w": 0,
+      "p2": 1,
+      "p3": 1,
+      "runs": 4,
+      "stakes": 605820
+    },
+    "宋文赫": {
+      "w": 0,
+      "p2": 1,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 8400000
+    },
+    "莫艾誠": {
+      "w": 0,
+      "p2": 0,
+      "p3": 1,
+      "runs": 3,
+      "stakes": 5050000
+    },
+    "韋紀力": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 5,
+      "stakes": 163950
+    },
+    "岩田康誠": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 2,
+      "stakes": 1680000
+    },
+    "莫雅": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 9,
+      "stakes": 1560000
+    },
+    "金美琪": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 4,
+      "stakes": 78120
+    },
+    "范奕倫": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 0
+    },
+    "杜俊誠": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 0
+    },
+    "岩田望來": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 0
+    },
+    "武豊": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 0
+    },
+    "易健寧": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 2,
+      "stakes": 23400
+    }
+  },
+  "trainerStats": {
+    "方嘉柏": {
+      "w": 23,
+      "p2": 14,
+      "p3": 9,
+      "runs": 193,
+      "stakes": 29304000
+    },
+    "伍鵬志": {
+      "w": 19,
+      "p2": 16,
+      "p3": 17,
+      "runs": 167,
+      "stakes": 27701990
+    },
+    "沈集成": {
+      "w": 19,
+      "p2": 17,
+      "p3": 10,
+      "runs": 195,
+      "stakes": 47111050
+    },
+    "游達榮": {
+      "w": 18,
+      "p2": 20,
+      "p3": 13,
+      "runs": 168,
+      "stakes": 30871050
+    },
+    "巫偉傑": {
+      "w": 15,
+      "p2": 15,
+      "p3": 15,
+      "runs": 179,
+      "stakes": 23523650
+    },
+    "姚本輝": {
+      "w": 16,
+      "p2": 18,
+      "p3": 16,
+      "runs": 172,
+      "stakes": 28967800
+    },
+    "大衛希斯": {
+      "w": 20,
+      "p2": 14,
+      "p3": 21,
+      "runs": 204,
+      "stakes": 47075710
+    },
+    "呂健威": {
+      "w": 14,
+      "p2": 18,
+      "p3": 23,
+      "runs": 167,
+      "stakes": 38726915
+    },
+    "賀賢": {
+      "w": 17,
+      "p2": 17,
+      "p3": 13,
+      "runs": 138,
+      "stakes": 23081330
+    },
+    "蔡約翰": {
+      "w": 17,
+      "p2": 15,
+      "p3": 8,
+      "runs": 168,
+      "stakes": 38903415
+    },
+    "廖康銘": {
+      "w": 12,
+      "p2": 14,
+      "p3": 24,
+      "runs": 177,
+      "stakes": 29105950
+    },
+    "羅富全": {
+      "w": 16,
+      "p2": 8,
+      "p3": 15,
+      "runs": 175,
+      "stakes": 60564575
+    },
+    "文家良": {
+      "w": 12,
+      "p2": 9,
+      "p3": 9,
+      "runs": 144,
+      "stakes": 14235805
+    },
+    "告東尼": {
+      "w": 12,
+      "p2": 18,
+      "p3": 16,
+      "runs": 208,
+      "stakes": 21599970
+    },
+    "徐雨石": {
+      "w": 12,
+      "p2": 10,
+      "p3": 13,
+      "runs": 177,
+      "stakes": 16763595
+    },
+    "韋達": {
+      "w": 8,
+      "p2": 15,
+      "p3": 9,
+      "runs": 158,
+      "stakes": 13468165
+    },
+    "鄭俊偉": {
+      "w": 10,
+      "p2": 7,
+      "p3": 12,
+      "runs": 112,
+      "stakes": 10600460
+    },
+    "蘇偉賢": {
+      "w": 10,
+      "p2": 7,
+      "p3": 12,
+      "runs": 154,
+      "stakes": 13101100
+    },
+    "黎昭昇": {
+      "w": 8,
+      "p2": 14,
+      "p3": 8,
+      "runs": 161,
+      "stakes": 12634795
+    },
+    "甘敏斯": {
+      "w": 9,
+      "p2": 9,
+      "p3": 8,
+      "runs": 72,
+      "stakes": 12366075
+    },
+    "葉楚航": {
+      "w": 3,
+      "p2": 7,
+      "p3": 7,
+      "runs": 138,
+      "stakes": 7202250
+    },
+    "桂福特": {
+      "w": 3,
+      "p2": 9,
+      "p3": 14,
+      "runs": 133,
+      "stakes": 9926100
+    },
+    "丁冠豪": {
+      "w": 2,
+      "p2": 4,
+      "p3": 2,
+      "runs": 74,
+      "stakes": 3084250
+    },
+    "韋嘉": {
+      "w": 0,
+      "p2": 1,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 8400000
+    },
+    "包義定": {
+      "w": 0,
+      "p2": 0,
+      "p3": 1,
+      "runs": 1,
+      "stakes": 4140000
+    },
+    "包紀耀": {
+      "w": 0,
+      "p2": 0,
+      "p3": 1,
+      "runs": 1,
+      "stakes": 2990000
+    },
+    "吉村圭司": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 2160000
+    },
+    "梅田智之": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 1680000
+    },
+    "葛威法": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 2,
+      "stakes": 2400000
+    },
+    "岳伯仁": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 3,
+      "stakes": 1560000
+    },
+    "布銘球": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 910000
+    },
+    "尾關知人": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 1400000
+    },
+    "費伯華及費蕾詠": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 0
+    },
+    "霍利達": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 0
+    },
+    "馬漢雅": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 520000
+    },
+    "游孝廉": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 0
+    },
+    "杉山晴紀": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 0
+    },
+    "武英智": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 0
+    },
+    "卓珍妮": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 0
+    },
+    "雷里雅": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 0
+    },
+    "蛯名正義": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 560000
+    },
+    "宋碩棠": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 0
+    },
+    "白祈達": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 0
+    },
+    "安田翔伍": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 0
+    },
+    "高野友和": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 720000
+    },
+    "郗國思": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 0
+    },
+    "活侯夫人及布特": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 0
+    },
+    "福永祐一": {
+      "w": 0,
+      "p2": 0,
+      "p3": 0,
+      "runs": 1,
+      "stakes": 0
+    }
+  },
+  "drawStats": {
+    "AWT_1200": {
+      "label": "沙田全天候 1200米 (近三季)",
+      "favWin": 32,
+      "favPlace": 63,
+      "draws": {
+        "1": {
+          "win": 9,
+          "place": 23
+        },
+        "2": {
+          "win": 13,
+          "place": 32
+        },
+        "3": {
+          "win": 11,
+          "place": 33
+        },
+        "4": {
+          "win": 19,
+          "place": 32
+        },
+        "5": {
+          "win": 5,
+          "place": 25
+        },
+        "6": {
+          "win": 13,
+          "place": 31
+        },
+        "7": {
+          "win": 7,
+          "place": 22
+        },
+        "8": {
+          "win": 5,
+          "place": 24
+        },
+        "9": {
+          "win": 2,
+          "place": 22
+        },
+        "10": {
+          "win": 11,
+          "place": 26
+        },
+        "11": {
+          "win": 5,
+          "place": 18
+        },
+        "12": {
+          "win": 2,
+          "place": 18
+        }
+      }
+    },
+    "AWT_1650": {
+      "label": "沙田全天候 1650米 (近三季)",
+      "favWin": 23,
+      "favPlace": 61,
+      "draws": {
+        "1": {
+          "win": 9,
+          "place": 31
+        },
+        "2": {
+          "win": 9,
+          "place": 27
+        },
+        "3": {
+          "win": 11,
+          "place": 19
+        },
+        "4": {
+          "win": 8,
+          "place": 25
+        },
+        "5": {
+          "win": 7,
+          "place": 25
+        },
+        "6": {
+          "win": 12,
+          "place": 31
+        },
+        "7": {
+          "win": 11,
+          "place": 30
+        },
+        "8": {
+          "win": 3,
+          "place": 24
+        },
+        "9": {
+          "win": 8,
+          "place": 25
+        },
+        "10": {
+          "win": 7,
+          "place": 21
+        },
+        "11": {
+          "win": 7,
+          "place": 18
+        },
+        "12": {
+          "win": 5,
+          "place": 17
+        },
+        "13": {
+          "win": 5,
+          "place": 14
+        },
+        "14": {
+          "win": 2,
+          "place": 9
+        }
+      }
+    },
+    "TURF_C3_1200": {
+      "label": "沙田草地 C+3 1200米 (近三季)",
+      "favWin": 41,
+      "favPlace": 67,
+      "draws": {
+        "1": {
+          "win": 9,
+          "place": 39
+        },
+        "2": {
+          "win": 16,
+          "place": 29
+        },
+        "3": {
+          "win": 9,
+          "place": 39
+        },
+        "4": {
+          "win": 8,
+          "place": 29
+        },
+        "5": {
+          "win": 8,
+          "place": 28
+        },
+        "6": {
+          "win": 7,
+          "place": 19
+        },
+        "7": {
+          "win": 5,
+          "place": 25
+        },
+        "8": {
+          "win": 11,
+          "place": 19
+        },
+        "9": {
+          "win": 7,
+          "place": 16
+        },
+        "10": {
+          "win": 8,
+          "place": 21
+        },
+        "11": {
+          "win": 10,
+          "place": 25
+        },
+        "12": {
+          "win": 5,
+          "place": 20
+        }
+      }
+    },
+    "TURF_C3_1400": {
+      "label": "沙田草地 C+3 1400米 (近三季)",
+      "favWin": 27,
+      "favPlace": 67,
+      "draws": {
+        "1": {
+          "win": 9,
+          "place": 26
+        },
+        "2": {
+          "win": 6,
+          "place": 31
+        },
+        "3": {
+          "win": 10,
+          "place": 26
+        },
+        "4": {
+          "win": 12,
+          "place": 27
+        },
+        "5": {
+          "win": 5,
+          "place": 23
+        },
+        "6": {
+          "win": 9,
+          "place": 27
+        },
+        "7": {
+          "win": 9,
+          "place": 21
+        },
+        "8": {
+          "win": 6,
+          "place": 25
+        },
+        "9": {
+          "win": 7,
+          "place": 16
+        },
+        "10": {
+          "win": 4,
+          "place": 19
+        },
+        "11": {
+          "win": 8,
+          "place": 24
+        },
+        "12": {
+          "win": 6,
+          "place": 15
+        },
+        "13": {
+          "win": 3,
+          "place": 11
+        },
+        "14": {
+          "win": 9,
+          "place": 14
+        }
+      }
+    },
+    "TURF_C3_1000": {
+      "label": "沙田草地 C+3 1000米 (近三季)",
+      "favWin": 27,
+      "favPlace": 55,
+      "draws": {
+        "1": {
+          "win": 5,
+          "place": 18
+        },
+        "2": {
+          "win": 5,
+          "place": 24
+        },
+        "3": {
+          "win": 0,
+          "place": 9
+        },
+        "4": {
+          "win": 18,
+          "place": 27
+        },
+        "5": {
+          "win": 0,
+          "place": 18
+        },
+        "6": {
+          "win": 14,
+          "place": 32
+        },
+        "7": {
+          "win": 23,
+          "place": 41
+        },
+        "8": {
+          "win": 10,
+          "place": 19
+        },
+        "9": {
+          "win": 10,
+          "place": 14
+        },
+        "10": {
+          "win": 0,
+          "place": 25
+        },
+        "11": {
+          "win": 11,
+          "place": 11
+        },
+        "12": {
+          "win": 5,
+          "place": 26
+        },
+        "13": {
+          "win": 5,
+          "place": 26
+        },
+        "14": {
+          "win": 6,
+          "place": 29
+        }
+      }
+    },
+    "RACE_1": {
+      "label": "跑馬地 1650米 草地 \"C+3\" 賽道 (近三季)",
+      "favWin": 18,
+      "favPlace": 61,
+      "draws": {
+        "1": {
+          "win": 6,
+          "place": 33
+        },
+        "2": {
+          "win": 14,
+          "place": 35
+        },
+        "3": {
+          "win": 16,
+          "place": 27
+        },
+        "4": {
+          "win": 2,
+          "place": 21
+        },
+        "5": {
+          "win": 4,
+          "place": 35
+        },
+        "6": {
+          "win": 8,
+          "place": 24
+        },
+        "7": {
+          "win": 4,
+          "place": 27
+        },
+        "8": {
+          "win": 10,
+          "place": 20
+        },
+        "9": {
+          "win": 15,
+          "place": 27
+        },
+        "10": {
+          "win": 7,
+          "place": 15
+        },
+        "11": {
+          "win": 7,
+          "place": 18
+        },
+        "12": {
+          "win": 10,
+          "place": 28
+        }
+      }
+    },
+    "RACE_2": {
+      "label": "跑馬地 1650米 草地 \"C+3\" 賽道 (近三季)",
+      "favWin": 18,
+      "favPlace": 61,
+      "draws": {
+        "1": {
+          "win": 6,
+          "place": 33
+        },
+        "2": {
+          "win": 14,
+          "place": 35
+        },
+        "3": {
+          "win": 16,
+          "place": 27
+        },
+        "4": {
+          "win": 2,
+          "place": 21
+        },
+        "5": {
+          "win": 4,
+          "place": 35
+        },
+        "6": {
+          "win": 8,
+          "place": 24
+        },
+        "7": {
+          "win": 4,
+          "place": 27
+        },
+        "8": {
+          "win": 10,
+          "place": 20
+        },
+        "9": {
+          "win": 15,
+          "place": 27
+        },
+        "10": {
+          "win": 7,
+          "place": 15
+        },
+        "11": {
+          "win": 7,
+          "place": 18
+        },
+        "12": {
+          "win": 10,
+          "place": 28
+        }
+      }
+    },
+    "RACE_3": {
+      "label": "跑馬地 2200米 草地 \"C+3\" 賽道 (近三季)",
+      "favWin": 14,
+      "favPlace": 71,
+      "draws": {
+        "1": {
+          "win": 43,
+          "place": 57
+        },
+        "2": {
+          "win": 0,
+          "place": 14
+        },
+        "3": {
+          "win": 14,
+          "place": 29
+        },
+        "4": {
+          "win": 0,
+          "place": 43
+        },
+        "5": {
+          "win": 0,
+          "place": 14
+        },
+        "6": {
+          "win": 0,
+          "place": 29
+        },
+        "7": {
+          "win": 29,
+          "place": 43
+        },
+        "8": {
+          "win": 0,
+          "place": 17
+        },
+        "9": {
+          "win": 17,
+          "place": 33
+        },
+        "10": {
+          "win": 0,
+          "place": 0
+        },
+        "11": {
+          "win": 0,
+          "place": 33
+        },
+        "12": {
+          "win": 0,
+          "place": 33
+        }
+      }
+    },
+    "RACE_4": {
+      "label": "跑馬地 1200米 草地 \"C+3\" 賽道 (近三季)",
+      "favWin": 27,
+      "favPlace": 53,
+      "draws": {
+        "1": {
+          "win": 14,
+          "place": 38
+        },
+        "2": {
+          "win": 4,
+          "place": 41
+        },
+        "3": {
+          "win": 4,
+          "place": 24
+        },
+        "4": {
+          "win": 15,
+          "place": 30
+        },
+        "5": {
+          "win": 18,
+          "place": 30
+        },
+        "6": {
+          "win": 9,
+          "place": 28
+        },
+        "7": {
+          "win": 9,
+          "place": 24
+        },
+        "8": {
+          "win": 3,
+          "place": 19
+        },
+        "9": {
+          "win": 7,
+          "place": 21
+        },
+        "10": {
+          "win": 4,
+          "place": 12
+        },
+        "11": {
+          "win": 10,
+          "place": 20
+        },
+        "12": {
+          "win": 4,
+          "place": 18
+        }
+      }
+    },
+    "RACE_5": {
+      "label": "跑馬地 1650米 草地 \"C+3\" 賽道 (近三季)",
+      "favWin": 18,
+      "favPlace": 61,
+      "draws": {
+        "1": {
+          "win": 6,
+          "place": 33
+        },
+        "2": {
+          "win": 14,
+          "place": 35
+        },
+        "3": {
+          "win": 16,
+          "place": 27
+        },
+        "4": {
+          "win": 2,
+          "place": 21
+        },
+        "5": {
+          "win": 4,
+          "place": 35
+        },
+        "6": {
+          "win": 8,
+          "place": 24
+        },
+        "7": {
+          "win": 4,
+          "place": 27
+        },
+        "8": {
+          "win": 10,
+          "place": 20
+        },
+        "9": {
+          "win": 15,
+          "place": 27
+        },
+        "10": {
+          "win": 7,
+          "place": 15
+        },
+        "11": {
+          "win": 7,
+          "place": 18
+        },
+        "12": {
+          "win": 10,
+          "place": 28
+        }
+      }
+    },
+    "RACE_6": {
+      "label": "跑馬地 1200米 草地 \"C+3\" 賽道 (近三季)",
+      "favWin": 27,
+      "favPlace": 53,
+      "draws": {
+        "1": {
+          "win": 14,
+          "place": 38
+        },
+        "2": {
+          "win": 4,
+          "place": 41
+        },
+        "3": {
+          "win": 4,
+          "place": 24
+        },
+        "4": {
+          "win": 15,
+          "place": 30
+        },
+        "5": {
+          "win": 18,
+          "place": 30
+        },
+        "6": {
+          "win": 9,
+          "place": 28
+        },
+        "7": {
+          "win": 9,
+          "place": 24
+        },
+        "8": {
+          "win": 3,
+          "place": 19
+        },
+        "9": {
+          "win": 7,
+          "place": 21
+        },
+        "10": {
+          "win": 4,
+          "place": 12
+        },
+        "11": {
+          "win": 10,
+          "place": 20
+        },
+        "12": {
+          "win": 4,
+          "place": 18
+        }
+      }
+    },
+    "RACE_7": {
+      "label": "跑馬地 1200米 草地 \"C+3\" 賽道 (近三季)",
+      "favWin": 27,
+      "favPlace": 53,
+      "draws": {
+        "1": {
+          "win": 14,
+          "place": 38
+        },
+        "2": {
+          "win": 4,
+          "place": 41
+        },
+        "3": {
+          "win": 4,
+          "place": 24
+        },
+        "4": {
+          "win": 15,
+          "place": 30
+        },
+        "5": {
+          "win": 18,
+          "place": 30
+        },
+        "6": {
+          "win": 9,
+          "place": 28
+        },
+        "7": {
+          "win": 9,
+          "place": 24
+        },
+        "8": {
+          "win": 3,
+          "place": 19
+        },
+        "9": {
+          "win": 7,
+          "place": 21
+        },
+        "10": {
+          "win": 4,
+          "place": 12
+        },
+        "11": {
+          "win": 10,
+          "place": 20
+        },
+        "12": {
+          "win": 4,
+          "place": 18
+        }
+      }
+    },
+    "RACE_8": {
+      "label": "跑馬地 1200米 草地 \"C+3\" 賽道 (近三季)",
+      "favWin": 27,
+      "favPlace": 53,
+      "draws": {
+        "1": {
+          "win": 14,
+          "place": 38
+        },
+        "2": {
+          "win": 4,
+          "place": 41
+        },
+        "3": {
+          "win": 4,
+          "place": 24
+        },
+        "4": {
+          "win": 15,
+          "place": 30
+        },
+        "5": {
+          "win": 18,
+          "place": 30
+        },
+        "6": {
+          "win": 9,
+          "place": 28
+        },
+        "7": {
+          "win": 9,
+          "place": 24
+        },
+        "8": {
+          "win": 3,
+          "place": 19
+        },
+        "9": {
+          "win": 7,
+          "place": 21
+        },
+        "10": {
+          "win": 4,
+          "place": 12
+        },
+        "11": {
+          "win": 10,
+          "place": 20
+        },
+        "12": {
+          "win": 4,
+          "place": 18
+        }
+      }
+    },
+    "RACE_9": {
+      "label": "跑馬地 1650米 草地 \"C+3\" 賽道 (近三季)",
+      "favWin": 18,
+      "favPlace": 61,
+      "draws": {
+        "1": {
+          "win": 6,
+          "place": 33
+        },
+        "2": {
+          "win": 14,
+          "place": 35
+        },
+        "3": {
+          "win": 16,
+          "place": 27
+        },
+        "4": {
+          "win": 2,
+          "place": 21
+        },
+        "5": {
+          "win": 4,
+          "place": 35
+        },
+        "6": {
+          "win": 8,
+          "place": 24
+        },
+        "7": {
+          "win": 4,
+          "place": 27
+        },
+        "8": {
+          "win": 10,
+          "place": 20
+        },
+        "9": {
+          "win": 15,
+          "place": 27
+        },
+        "10": {
+          "win": 7,
+          "place": 15
+        },
+        "11": {
+          "win": 7,
+          "place": 18
+        },
+        "12": {
+          "win": 10,
+          "place": 28
+        }
+      }
+    },
+    "RACE_10": {
+      "label": "沙田 1200米 草地 \"C+3\" 賽道 (近三季)",
+      "favWin": 40,
+      "favPlace": 68,
+      "draws": {
+        "1": {
+          "win": 9,
+          "place": 39
+        },
+        "2": {
+          "win": 16,
+          "place": 29
+        },
+        "3": {
+          "win": 9,
+          "place": 38
+        },
+        "4": {
+          "win": 8,
+          "place": 29
+        },
+        "5": {
+          "win": 8,
+          "place": 29
+        },
+        "6": {
+          "win": 7,
+          "place": 18
+        },
+        "7": {
+          "win": 5,
+          "place": 25
+        },
+        "8": {
+          "win": 11,
+          "place": 20
+        },
+        "9": {
+          "win": 7,
+          "place": 16
+        },
+        "10": {
+          "win": 8,
+          "place": 20
+        },
+        "11": {
+          "win": 10,
+          "place": 25
+        },
+        "12": {
+          "win": 6,
+          "place": 21
+        }
+      }
+    },
+    "RACE_11": {
+      "label": "沙田 1600米 草地 \"C+3\" 賽道 (近三季)",
+      "favWin": 35,
+      "favPlace": 61,
+      "draws": {
+        "1": {
+          "win": 17,
+          "place": 30
+        },
+        "2": {
+          "win": 16,
+          "place": 39
+        },
+        "3": {
+          "win": 16,
+          "place": 39
+        },
+        "4": {
+          "win": 10,
+          "place": 39
+        },
+        "5": {
+          "win": 0,
+          "place": 3
+        },
+        "6": {
+          "win": 3,
+          "place": 35
+        },
+        "7": {
+          "win": 0,
+          "place": 16
+        },
+        "8": {
+          "win": 0,
+          "place": 10
+        },
+        "9": {
+          "win": 10,
+          "place": 19
+        },
+        "10": {
+          "win": 7,
+          "place": 17
+        },
+        "11": {
+          "win": 7,
+          "place": 21
+        },
+        "12": {
+          "win": 4,
+          "place": 7
+        },
+        "13": {
+          "win": 0,
+          "place": 11
+        },
+        "14": {
+          "win": 14,
+          "place": 21
+        }
+      }
+    }
+  },
+  "liveOdds": {
+    "1": {
+      "1": {
+        "win": 5.2,
+        "pla": 2.2,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "2": {
+        "win": 27.0,
+        "pla": 6.2,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "3": {
+        "win": 20.0,
+        "pla": 4.2,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "4": {
+        "win": 23.0,
+        "pla": 5.4,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "5": {
+        "win": 28.0,
+        "pla": 6.7,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "6": {
+        "win": 12.0,
+        "pla": 3.6,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "7": {
+        "win": 15.0,
+        "pla": 3.5,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "8": {
+        "win": 7.1,
+        "pla": 2.2,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "9": {
+        "win": 5.3,
+        "pla": 1.8,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "10": {
+        "win": 16.0,
+        "pla": 3.8,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "11": {
+        "win": 4.5,
+        "pla": 4.5,
+        "fav": true,
+        "drop": 0,
+        "scratched": false
+      },
+      "12": {
+        "win": 9.5,
+        "pla": 2.3,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      }
+    },
+    "2": {
+      "1": {
+        "win": 3.9,
+        "pla": 2.3,
+        "fav": true,
+        "drop": 0,
+        "scratched": false
+      },
+      "2": {
+        "win": 19.0,
+        "pla": 5.4,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "3": {
+        "win": 12.0,
+        "pla": 3.4,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "4": {
+        "win": 16.0,
+        "pla": 5.3,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "5": {
+        "win": 8.4,
+        "pla": 2.6,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "6": {
+        "win": 13.0,
+        "pla": 5.5,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "7": {
+        "win": 9.9,
+        "pla": 2.9,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "8": {
+        "win": 18.0,
+        "pla": 5.2,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "9": {
+        "win": 9.5,
+        "pla": 2.5,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "10": {
+        "win": 15.0,
+        "pla": 3.7,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "11": {
+        "win": 8.1,
+        "pla": 2.4,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "12": {
+        "win": 7.6,
+        "pla": 2.8,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      }
+    },
+    "3": {
+      "1": {
+        "win": 18.0,
+        "pla": 4.4,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "2": {
+        "win": 5.2,
+        "pla": 1.9,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "3": {
+        "win": 6.4,
+        "pla": 3.0,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "4": {
+        "win": 31.0,
+        "pla": 8.8,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "5": {
+        "win": 17.0,
+        "pla": 6.1,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "6": {
+        "win": 31.0,
+        "pla": 7.1,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "7": {
+        "win": 8.0,
+        "pla": 2.8,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "8": {
+        "win": 25.0,
+        "pla": 5.7,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "9": {
+        "win": 30.0,
+        "pla": 6.3,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "10": {
+        "win": 6.8,
+        "pla": 1.9,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "11": {
+        "win": 14.0,
+        "pla": 3.7,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "12": {
+        "win": 3.6,
+        "pla": 1.4,
+        "fav": true,
+        "drop": 0,
+        "scratched": false
+      }
+    },
+    "4": {
+      "1": {
+        "win": 7.0,
+        "pla": 2.5,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "2": {
+        "win": 51.0,
+        "pla": 10.0,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "3": {
+        "win": 45.0,
+        "pla": 9.0,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "4": {
+        "win": 12.0,
+        "pla": 3.8,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "5": {
+        "win": 10.0,
+        "pla": 4.0,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "6": {
+        "win": 5.8,
+        "pla": 1.7,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "7": {
+        "win": 30.0,
+        "pla": 7.1,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "8": {
+        "win": 9.8,
+        "pla": 2.9,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "9": {
+        "win": 4.1,
+        "pla": 1.8,
+        "fav": true,
+        "drop": 0,
+        "scratched": false
+      },
+      "10": {
+        "win": 27.0,
+        "pla": 6.9,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "11": {
+        "win": 9.9,
+        "pla": 2.7,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "12": {
+        "win": 6.0,
+        "pla": 2.4,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      }
+    },
+    "5": {
+      "1": {
+        "win": 6.8,
+        "pla": 2.8,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "2": {
+        "win": 11.0,
+        "pla": 2.8,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "3": {
+        "win": 14.0,
+        "pla": 4.8,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "4": {
+        "win": 25.0,
+        "pla": 8.2,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "5": {
+        "win": 4.4,
+        "pla": 2.0,
+        "fav": true,
+        "drop": 0,
+        "scratched": false
+      },
+      "6": {
+        "win": 6.3,
+        "pla": 1.7,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "7": {
+        "win": 24.0,
+        "pla": 7.5,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "8": {
+        "win": 8.6,
+        "pla": 2.9,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "9": {
+        "win": 14.0,
+        "pla": 4.1,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "10": {
+        "win": 15.0,
+        "pla": 3.9,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "11": {
+        "win": 8.1,
+        "pla": 3.3,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "12": {
+        "win": 14.0,
+        "pla": 3.7,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      }
+    },
+    "6": {
+      "1": {
+        "win": 15.0,
+        "pla": 5.3,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "2": {
+        "win": 6.1,
+        "pla": 2.5,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "3": {
+        "win": 4.2,
+        "pla": 1.5,
+        "fav": true,
+        "drop": 0,
+        "scratched": false
+      },
+      "4": {
+        "win": 41.0,
+        "pla": 11.0,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "5": {
+        "win": 13.0,
+        "pla": 5.0,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "6": {
+        "win": 6.8,
+        "pla": 2.1,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "7": {
+        "win": 10.0,
+        "pla": 2.4,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "8": {
+        "win": 8.6,
+        "pla": 2.8,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "9": {
+        "win": 8.5,
+        "pla": 2.9,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "10": {
+        "win": 16.0,
+        "pla": 5.9,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "11": {
+        "win": 13.0,
+        "pla": 4.2,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "12": {
+        "win": 27.0,
+        "pla": 7.5,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      }
+    },
+    "7": {
+      "1": {
+        "win": 8.5,
+        "pla": 3.0,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "2": {
+        "win": 33.0,
+        "pla": 9.1,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "3": {
+        "win": 8.6,
+        "pla": 3.6,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "4": {
+        "win": 20.0,
+        "pla": 5.7,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "5": {
+        "win": 25.0,
+        "pla": 8.3,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "6": {
+        "win": 11.0,
+        "pla": 4.7,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "7": {
+        "win": 5.5,
+        "pla": 2.6,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "8": {
+        "win": 6.7,
+        "pla": 2.6,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "9": {
+        "win": 34.0,
+        "pla": 9.1,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "10": {
+        "win": 3.8,
+        "pla": 1.0,
+        "fav": true,
+        "drop": 0,
+        "scratched": false
+      },
+      "11": {
+        "win": 16.0,
+        "pla": 5.4,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "12": {
+        "win": 10.0,
+        "pla": 3.5,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      }
+    },
+    "8": {
+      "1": {
+        "win": 9.1,
+        "pla": 2.9,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "2": {
+        "win": 3.2,
+        "pla": 1.7,
+        "fav": true,
+        "drop": 0,
+        "scratched": false
+      },
+      "3": {
+        "win": 10.0,
+        "pla": 3.7,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "4": {
+        "win": 5.0,
+        "pla": 1.6,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "5": {
+        "win": 25.0,
+        "pla": 7.2,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "6": {
+        "win": 22.0,
+        "pla": 4.9,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "7": {
+        "win": 25.0,
+        "pla": 6.1,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "8": {
+        "win": 16.0,
+        "pla": 4.8,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "9": {
+        "win": 8.4,
+        "pla": 2.4,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "10": {
+        "win": 21.0,
+        "pla": 5.8,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "11": {
+        "win": 28.0,
+        "pla": 5.3,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "12": {
+        "win": 8.5,
+        "pla": 2.7,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      }
+    },
+    "9": {
+      "1": {
+        "win": 12.0,
+        "pla": 2.2,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "2": {
+        "win": 13.0,
+        "pla": 3.8,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "3": {
+        "win": 32.0,
+        "pla": 9.3,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "4": {
+        "win": 7.6,
+        "pla": 3.0,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "5": {
+        "win": 5.5,
+        "pla": 2.1,
+        "fav": true,
+        "drop": 0,
+        "scratched": false
+      },
+      "6": {
+        "win": 8.8,
+        "pla": 3.6,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "7": {
+        "win": 10.0,
+        "pla": 3.0,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "8": {
+        "win": 15.0,
+        "pla": 4.5,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "9": {
+        "win": 6.4,
+        "pla": 2.7,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "10": {
+        "win": 18.0,
+        "pla": 5.3,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "11": {
+        "win": 9.0,
+        "pla": 3.3,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      },
+      "12": {
+        "win": 8.8,
+        "pla": 3.1,
+        "fav": false,
+        "drop": 0,
+        "scratched": false
+      }
+    }
+  },
+  "races": [
+    {
+      "raceNo": 1,
+      "name": "水星讓賽",
+      "time": "18:40",
+      "surface": "草地",
+      "course": "C+3 賽道",
+      "distance": 1650,
+      "classNum": 5,
+      "className": "第五班",
+      "ratingRange": "40-0",
+      "prize": 875000,
+      "drawKey": "RACE_1",
+      "stdTime": 100.1,
+      "runners": [
+        {
+          "no": 1,
+          "name": "富裕君子",
+          "brand": "H447",
+          "form": "9/7/13/5/8/1",
+          "wt": 134,
+          "jockey": "麥文堅",
+          "claim": 0,
+          "draw": 6,
+          "trainer": "方嘉柏",
+          "rtg": 39,
+          "rtgDelta": -2,
+          "horseWt": 1020,
+          "horseWtDelta": 6,
+          "bestTime": "1.38.85",
+          "age": 6,
+          "stakes": 40950,
+          "ace": true,
+          "days": 28,
+          "gear": "TT"
+        },
+        {
+          "no": 2,
+          "name": "榮耀盛甲",
+          "brand": "K290",
+          "form": "14/10/11/12/8/13",
+          "wt": 132,
+          "jockey": "艾道拿",
+          "claim": 0,
+          "draw": 3,
+          "trainer": "黎昭昇",
+          "rtg": 37,
+          "rtgDelta": -2,
+          "horseWt": 1031,
+          "horseWtDelta": 37,
+          "bestTime": "1.39.05",
+          "age": 5,
+          "stakes": 0,
+          "ace": true,
+          "days": 101,
+          "gear": "B/TT2"
+        },
+        {
+          "no": 3,
+          "name": "暴風一族",
+          "brand": "K104",
+          "form": "11/6/6/7/8/4",
+          "wt": 128,
+          "jockey": "黎應揚",
+          "claim": 0,
+          "draw": 7,
+          "trainer": "桂福特",
+          "rtg": 33,
+          "rtgDelta": -2,
+          "horseWt": 1132,
+          "horseWtDelta": -9,
+          "bestTime": "1.40.81",
+          "age": 5,
+          "stakes": 35000,
+          "ace": true,
+          "days": 17,
+          "gear": "B-/CP1"
+        },
+        {
+          "no": 4,
+          "name": "良駒好友",
+          "brand": "H454",
+          "form": "10/11/9/6/9/6",
+          "wt": 127,
+          "jockey": "紀仁安",
+          "claim": 0,
+          "draw": 11,
+          "trainer": "文家良",
+          "rtg": 32,
+          "rtgDelta": -2,
+          "horseWt": 1201,
+          "horseWtDelta": 9,
+          "bestTime": "",
+          "age": 7,
+          "stakes": 23400,
+          "ace": true,
+          "days": 28,
+          "gear": "B/TT"
+        },
+        {
+          "no": 5,
+          "name": "駿美一生",
+          "brand": "L085",
+          "form": "12/7/10/13/9/7",
+          "wt": 127,
+          "jockey": "何澤堯",
+          "claim": 0,
+          "draw": 1,
+          "trainer": "葉楚航",
+          "rtg": 32,
+          "rtgDelta": -2,
+          "horseWt": 1024,
+          "horseWtDelta": -7,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 0,
+          "ace": true,
+          "days": 24,
+          "gear": "SR/TT"
+        },
+        {
+          "no": 6,
+          "name": "鑽得勝",
+          "brand": "K216",
+          "form": "9/1/6/2/6/11",
+          "wt": 126,
+          "jockey": "金誠剛",
+          "claim": 0,
+          "draw": 2,
+          "trainer": "游達榮",
+          "rtg": 31,
+          "rtgDelta": 0,
+          "horseWt": 1024,
+          "horseWtDelta": -33,
+          "bestTime": "1.40.32",
+          "age": 5,
+          "stakes": 708750,
+          "ace": true,
+          "days": 28,
+          "gear": "B"
+        },
+        {
+          "no": 7,
+          "name": "多彩多姿",
+          "brand": "J312",
+          "form": "4/2/5/4/9/9",
+          "wt": 125,
+          "jockey": "楊明綸",
+          "claim": 0,
+          "draw": 9,
+          "trainer": "蘇偉賢",
+          "rtg": 30,
+          "rtgDelta": 0,
+          "horseWt": 1170,
+          "horseWtDelta": 4,
+          "bestTime": "",
+          "age": 6,
+          "stakes": 319375,
+          "ace": true,
+          "days": 17,
+          "gear": "CP-/XB/TT"
+        },
+        {
+          "no": 8,
+          "name": "萬事勝利",
+          "brand": "L163",
+          "form": "4/5/7/9/5/7",
+          "wt": 124,
+          "jockey": "蔡明紹",
+          "claim": 0,
+          "draw": 10,
+          "trainer": "告東尼",
+          "rtg": 29,
+          "rtgDelta": -1,
+          "horseWt": 1123,
+          "horseWtDelta": -6,
+          "bestTime": "1.41.01",
+          "age": 4,
+          "stakes": 113750,
+          "ace": true,
+          "days": 24,
+          "gear": "B/TT"
+        },
+        {
+          "no": 9,
+          "name": "銳一",
+          "brand": "J037",
+          "form": "2/2/3/8/4/4",
+          "wt": 124,
+          "jockey": "杜苑欣",
+          "claim": 0,
+          "draw": 12,
+          "trainer": "甘敏斯",
+          "rtg": 29,
+          "rtgDelta": 1,
+          "horseWt": 1115,
+          "horseWtDelta": 4,
+          "bestTime": "1.39.55",
+          "age": 7,
+          "stakes": 520625,
+          "ace": false,
+          "days": 21,
+          "gear": "B/TT"
+        },
+        {
+          "no": 10,
+          "name": "駟跑得",
+          "brand": "G095",
+          "form": "10/8/8/8/4/7",
+          "wt": 119,
+          "jockey": "鍾易禮",
+          "claim": 2,
+          "draw": 4,
+          "trainer": "徐雨石",
+          "rtg": 24,
+          "rtgDelta": -2,
+          "horseWt": 1217,
+          "horseWtDelta": 16,
+          "bestTime": "1.39.19",
+          "age": 9,
+          "stakes": 52500,
+          "ace": false,
+          "days": 39,
+          "gear": "B/TT"
+        },
+        {
+          "no": 11,
+          "name": "精算特殊",
+          "brand": "H354",
+          "form": "7/10/6/14/11/12",
+          "wt": 119,
+          "jockey": "潘明輝",
+          "claim": 0,
+          "draw": 5,
+          "trainer": "鄭俊偉",
+          "rtg": 24,
+          "rtgDelta": -2,
+          "horseWt": 1086,
+          "horseWtDelta": -5,
+          "bestTime": "",
+          "age": 7,
+          "stakes": 17500,
+          "ace": true,
+          "days": 39,
+          "gear": "V/TT"
+        },
+        {
+          "no": 12,
+          "name": "威威父子",
+          "brand": "H419",
+          "form": "9/4/3/3/5/7",
+          "wt": 118,
+          "jockey": "田泰安",
+          "claim": 0,
+          "draw": 8,
+          "trainer": "巫偉傑",
+          "rtg": 23,
+          "rtgDelta": -2,
+          "horseWt": 1025,
+          "horseWtDelta": -7,
+          "bestTime": "1.39.40",
+          "age": 7,
+          "stakes": 253750,
+          "ace": true,
+          "days": 21,
+          "gear": "CP"
+        }
+      ]
+    },
+    {
+      "raceNo": 2,
+      "name": "金星讓賽",
+      "time": "19:10",
+      "surface": "草地",
+      "course": "C+3 賽道",
+      "distance": 1650,
+      "classNum": 4,
+      "className": "第四班",
+      "ratingRange": "60-40",
+      "prize": 1170000,
+      "drawKey": "RACE_2",
+      "stdTime": 100.1,
+      "runners": [
+        {
+          "no": 1,
+          "name": "北斗福星",
+          "brand": "L238",
+          "form": "9/6/5/3/8/3",
+          "wt": 135,
+          "jockey": "麥文堅",
+          "claim": 0,
+          "draw": 1,
+          "trainer": "方嘉柏",
+          "rtg": 58,
+          "rtgDelta": -2,
+          "horseWt": 1162,
+          "horseWtDelta": 7,
+          "bestTime": "1.40.10",
+          "age": 4,
+          "stakes": 348500,
+          "ace": false,
+          "days": 42,
+          "gear": "B1/TT1"
+        },
+        {
+          "no": 2,
+          "name": "三寶進財",
+          "brand": "L167",
+          "form": "3/11/10/4/11",
+          "wt": 135,
+          "jockey": "艾道拿",
+          "claim": 0,
+          "draw": 10,
+          "trainer": "游達榮",
+          "rtg": 58,
+          "rtgDelta": 0,
+          "horseWt": 1169,
+          "horseWtDelta": -13,
+          "bestTime": "1.42.06",
+          "age": 5,
+          "stakes": 134550,
+          "ace": true,
+          "days": 24,
+          "gear": "CP/TT"
+        },
+        {
+          "no": 3,
+          "name": "本領非凡",
+          "brand": "J137",
+          "form": "12/4/3/6/2/2",
+          "wt": 133,
+          "jockey": "黎應揚",
+          "claim": 0,
+          "draw": 5,
+          "trainer": "羅富全",
+          "rtg": 56,
+          "rtgDelta": -2,
+          "horseWt": 1070,
+          "horseWtDelta": 1,
+          "bestTime": "1.38.81",
+          "age": 7,
+          "stakes": 204750,
+          "ace": false,
+          "days": 17,
+          "gear": "TT"
+        },
+        {
+          "no": 4,
+          "name": "劍飛聲",
+          "brand": "L097",
+          "form": "12/11/7/9/1/8",
+          "wt": 133,
+          "jockey": "蔡明紹",
+          "claim": 0,
+          "draw": 9,
+          "trainer": "告東尼",
+          "rtg": 56,
+          "rtgDelta": -2,
+          "horseWt": 1160,
+          "horseWtDelta": 10,
+          "bestTime": "1.39.88",
+          "age": 5,
+          "stakes": 0,
+          "ace": false,
+          "days": 39,
+          "gear": "TT"
+        },
+        {
+          "no": 5,
+          "name": "鋁神",
+          "brand": "K105",
+          "form": "4/6/7/12/6/2",
+          "wt": 130,
+          "jockey": "霍宏聲",
+          "claim": 0,
+          "draw": 6,
+          "trainer": "廖康銘",
+          "rtg": 53,
+          "rtgDelta": -1,
+          "horseWt": 1125,
+          "horseWtDelta": 12,
+          "bestTime": "",
+          "age": 5,
+          "stakes": 93600,
+          "ace": true,
+          "days": 24,
+          "gear": "B-/XB"
+        },
+        {
+          "no": 6,
+          "name": "加州熱浪",
+          "brand": "K477",
+          "form": "5/6/3/4/5/8",
+          "wt": 126,
+          "jockey": "何澤堯",
+          "claim": 0,
+          "draw": 11,
+          "trainer": "巫偉傑",
+          "rtg": 49,
+          "rtgDelta": -2,
+          "horseWt": 1132,
+          "horseWtDelta": 6,
+          "bestTime": "",
+          "age": 5,
+          "stakes": 310050,
+          "ace": true,
+          "days": 24,
+          "gear": "B/XB/TT"
+        },
+        {
+          "no": 7,
+          "name": "頑童",
+          "brand": "L144",
+          "form": "3/4/1/2/3/5",
+          "wt": 125,
+          "jockey": "楊明綸",
+          "claim": 0,
+          "draw": 4,
+          "trainer": "鄭俊偉",
+          "rtg": 48,
+          "rtgDelta": 0,
+          "horseWt": 1132,
+          "horseWtDelta": -5,
+          "bestTime": "1.41.68",
+          "age": 4,
+          "stakes": 1105650,
+          "ace": true,
+          "days": 14,
+          "gear": "H"
+        },
+        {
+          "no": 8,
+          "name": "龍騰盛世",
+          "brand": "L335",
+          "form": "11/5/5",
+          "wt": 123,
+          "jockey": "希威森",
+          "claim": 0,
+          "draw": 8,
+          "trainer": "呂健威",
+          "rtg": 46,
+          "rtgDelta": -2,
+          "horseWt": 1113,
+          "horseWtDelta": 24,
+          "bestTime": "",
+          "age": 3,
+          "stakes": 0,
+          "ace": true,
+          "days": 65,
+          "gear": "TT"
+        },
+        {
+          "no": 9,
+          "name": "飛躍星伴",
+          "brand": "L189",
+          "form": "5/10/7/11/1/6",
+          "wt": 123,
+          "jockey": "班德禮",
+          "claim": 0,
+          "draw": 3,
+          "trainer": "大衛希斯",
+          "rtg": 46,
+          "rtgDelta": -1,
+          "horseWt": 1190,
+          "horseWtDelta": 21,
+          "bestTime": "1.40.44",
+          "age": 4,
+          "stakes": 40950,
+          "ace": true,
+          "days": 14,
+          "gear": "CP"
+        },
+        {
+          "no": 10,
+          "name": "玄宇宙",
+          "brand": "L257",
+          "form": "12/8/9/13/11",
+          "wt": 120,
+          "jockey": "奧璇璧",
+          "claim": 0,
+          "draw": 12,
+          "trainer": "丁冠豪",
+          "rtg": 43,
+          "rtgDelta": -2,
+          "horseWt": 1061,
+          "horseWtDelta": 1,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 0,
+          "ace": false,
+          "days": 45,
+          "gear": "H/TT"
+        },
+        {
+          "no": 11,
+          "name": "愛心萬里",
+          "brand": "L165",
+          "form": "1/8/4/12/11/7",
+          "wt": 120,
+          "jockey": "巴度",
+          "claim": 0,
+          "draw": 7,
+          "trainer": "姚本輝",
+          "rtg": 43,
+          "rtgDelta": 5,
+          "horseWt": 1157,
+          "horseWtDelta": 15,
+          "bestTime": "1.40.73",
+          "age": 4,
+          "stakes": 560200,
+          "ace": false,
+          "days": 42,
+          "gear": "V"
+        },
+        {
+          "no": 12,
+          "name": "總統輝煌",
+          "brand": "L241",
+          "form": "5/3/14/12/10/11",
+          "wt": 119,
+          "jockey": "杜苑欣",
+          "claim": 0,
+          "draw": 2,
+          "trainer": "沈集成",
+          "rtg": 42,
+          "rtgDelta": -1,
+          "horseWt": 1094,
+          "horseWtDelta": -5,
+          "bestTime": "1.42.08",
+          "age": 3,
+          "stakes": 175500,
+          "ace": true,
+          "days": 21,
+          "gear": "TT"
+        }
+      ]
+    },
+    {
+      "raceNo": 3,
+      "name": "火星讓賽",
+      "time": "19:40",
+      "surface": "草地",
+      "course": "C+3 賽道",
+      "distance": 2200,
+      "classNum": 3,
+      "className": "第三班",
+      "ratingRange": "80-60",
+      "prize": 2050000,
+      "drawKey": "RACE_3",
+      "stdTime": 136.85,
+      "runners": [
+        {
+          "no": 1,
+          "name": "展雄志",
+          "brand": "L396",
+          "form": "6/1/4/8/4/7",
+          "wt": 134,
+          "jockey": "艾道拿",
+          "claim": 0,
+          "draw": 9,
+          "trainer": "大衛希斯",
+          "rtg": 78,
+          "rtgDelta": 0,
+          "horseWt": 1081,
+          "horseWtDelta": -3,
+          "bestTime": "",
+          "age": 5,
+          "stakes": 2812000,
+          "ace": false,
+          "days": 31,
+          "gear": ""
+        },
+        {
+          "no": 2,
+          "name": "好實力",
+          "brand": "K381",
+          "form": "3/6/4/2/3/3",
+          "wt": 131,
+          "jockey": "紀仁安",
+          "claim": 0,
+          "draw": 1,
+          "trainer": "呂健威",
+          "rtg": 75,
+          "rtgDelta": 0,
+          "horseWt": 1094,
+          "horseWtDelta": 1,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 830250,
+          "ace": false,
+          "days": 21,
+          "gear": "TT"
+        },
+        {
+          "no": 3,
+          "name": "安帝",
+          "brand": "L107",
+          "form": "9/8/2/9/1/3",
+          "wt": 130,
+          "jockey": "麥文堅",
+          "claim": 0,
+          "draw": 3,
+          "trainer": "蔡約翰",
+          "rtg": 74,
+          "rtgDelta": -1,
+          "horseWt": 1085,
+          "horseWtDelta": -12,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 0,
+          "ace": true,
+          "days": 10,
+          "gear": "XB/TT"
+        },
+        {
+          "no": 4,
+          "name": "駿夢飛凡",
+          "brand": "L494",
+          "form": "13/10",
+          "wt": 128,
+          "jockey": "希威森",
+          "claim": 0,
+          "draw": 5,
+          "trainer": "游達榮",
+          "rtg": 72,
+          "rtgDelta": -2,
+          "horseWt": 1075,
+          "horseWtDelta": -18,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 0,
+          "ace": false,
+          "days": 10,
+          "gear": "TT"
+        },
+        {
+          "no": 5,
+          "name": "川河耀駒",
+          "brand": "L109",
+          "form": "6/12/8/3/11/3",
+          "wt": 122,
+          "jockey": "黃智弘",
+          "claim": 3,
+          "draw": 12,
+          "trainer": "方嘉柏",
+          "rtg": 66,
+          "rtgDelta": -2,
+          "horseWt": 1054,
+          "horseWtDelta": 7,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 41000,
+          "ace": false,
+          "days": 21,
+          "gear": "TT"
+        },
+        {
+          "no": 6,
+          "name": "驥跑得",
+          "brand": "K206",
+          "form": "10/14/6/10/14/11",
+          "wt": 120,
+          "jockey": "蔡明紹",
+          "claim": 0,
+          "draw": 11,
+          "trainer": "丁冠豪",
+          "rtg": 64,
+          "rtgDelta": -2,
+          "horseWt": 1181,
+          "horseWtDelta": 12,
+          "bestTime": "2.15.85",
+          "age": 6,
+          "stakes": 0,
+          "ace": true,
+          "days": 10,
+          "gear": ""
+        },
+        {
+          "no": 7,
+          "name": "豐辰",
+          "brand": "K004",
+          "form": "6/10/9/8/6/4",
+          "wt": 120,
+          "jockey": "田泰安",
+          "claim": 0,
+          "draw": 2,
+          "trainer": "徐雨石",
+          "rtg": 64,
+          "rtgDelta": -2,
+          "horseWt": 1131,
+          "horseWtDelta": 6,
+          "bestTime": "2.15.25",
+          "age": 5,
+          "stakes": 78200,
+          "ace": false,
+          "days": 10,
+          "gear": "H"
+        },
+        {
+          "no": 8,
+          "name": "年年友福",
+          "brand": "G463",
+          "form": "12/11/2/1/8/11",
+          "wt": 119,
+          "jockey": "袁幸堯",
+          "claim": 7,
+          "draw": 8,
+          "trainer": "沈集成",
+          "rtg": 63,
+          "rtgDelta": 0,
+          "horseWt": 1235,
+          "horseWtDelta": 20,
+          "bestTime": "",
+          "age": 8,
+          "stakes": 430500,
+          "ace": false,
+          "days": 39,
+          "gear": "B/TT"
+        },
+        {
+          "no": 9,
+          "name": "財富非凡",
+          "brand": "L057",
+          "form": "8/4/5/7/1/4",
+          "wt": 117,
+          "jockey": "何澤堯",
+          "claim": 0,
+          "draw": 7,
+          "trainer": "巫偉傑",
+          "rtg": 61,
+          "rtgDelta": -1,
+          "horseWt": 1114,
+          "horseWtDelta": 10,
+          "bestTime": "",
+          "age": 5,
+          "stakes": 194750,
+          "ace": false,
+          "days": 21,
+          "gear": "CP/TT"
+        },
+        {
+          "no": 10,
+          "name": "幸運威龍",
+          "brand": "L125",
+          "form": "1/1/6/7/2/2",
+          "wt": 117,
+          "jockey": "潘明輝",
+          "claim": 0,
+          "draw": 4,
+          "trainer": "羅富全",
+          "rtg": 61,
+          "rtgDelta": 7,
+          "horseWt": 1342,
+          "horseWtDelta": -9,
+          "bestTime": "2.19.88",
+          "age": 4,
+          "stakes": 1333800,
+          "ace": false,
+          "days": 21,
+          "gear": "CP/TT"
+        },
+        {
+          "no": 11,
+          "name": "縱橫天地",
+          "brand": "L410",
+          "form": "5/11/11/12/9",
+          "wt": 116,
+          "jockey": "奧璇璧",
+          "claim": 0,
+          "draw": 10,
+          "trainer": "黎昭昇",
+          "rtg": 60,
+          "rtgDelta": -2,
+          "horseWt": 1099,
+          "horseWtDelta": -6,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 71750,
+          "ace": false,
+          "days": 21,
+          "gear": "B/TT"
+        },
+        {
+          "no": 12,
+          "name": "捷威",
+          "brand": "K547",
+          "form": "3/2/2/9/1/2",
+          "wt": 116,
+          "jockey": "杜苑欣",
+          "claim": 0,
+          "draw": 6,
+          "trainer": "姚本輝",
+          "rtg": 60,
+          "rtgDelta": 0,
+          "horseWt": 1150,
+          "horseWtDelta": 10,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 625950,
+          "ace": false,
+          "days": 39,
+          "gear": "B"
+        }
+      ]
+    },
+    {
+      "raceNo": 4,
+      "name": "木星讓賽",
+      "time": "20:10",
+      "surface": "草地",
+      "course": "C+3 賽道",
+      "distance": 1200,
+      "classNum": 4,
+      "className": "第四班",
+      "ratingRange": "60-40",
+      "prize": 1170000,
+      "drawKey": "RACE_4",
+      "stdTime": 69.85,
+      "runners": [
+        {
+          "no": 1,
+          "name": "首飾悟空",
+          "brand": "K314",
+          "form": "12/4/10/3/2/5",
+          "wt": 135,
+          "jockey": "艾道拿",
+          "claim": 0,
+          "draw": 4,
+          "trainer": "蔡約翰",
+          "rtg": 60,
+          "rtgDelta": -2,
+          "horseWt": 1191,
+          "horseWtDelta": -9,
+          "bestTime": "1.09.73",
+          "age": 5,
+          "stakes": 325500,
+          "ace": false,
+          "days": 21,
+          "gear": "TT"
+        },
+        {
+          "no": 2,
+          "name": "遨遊飛翔",
+          "brand": "L398",
+          "form": "14/14/14",
+          "wt": 134,
+          "jockey": "何澤堯",
+          "claim": 0,
+          "draw": 10,
+          "trainer": "羅富全",
+          "rtg": 59,
+          "rtgDelta": -2,
+          "horseWt": 1231,
+          "horseWtDelta": -3,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 0,
+          "ace": false,
+          "days": 39,
+          "gear": "TT"
+        },
+        {
+          "no": 3,
+          "name": "戀愛最火",
+          "brand": "L394",
+          "form": "12/12/12/14/14",
+          "wt": 128,
+          "jockey": "金誠剛",
+          "claim": 0,
+          "draw": 5,
+          "trainer": "葉楚航",
+          "rtg": 53,
+          "rtgDelta": -3,
+          "horseWt": 1019,
+          "horseWtDelta": -1,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 0,
+          "ace": false,
+          "days": 10,
+          "gear": "CP/TT"
+        },
+        {
+          "no": 4,
+          "name": "紅愛舍",
+          "brand": "H110",
+          "form": "9/14/7/7/8/9",
+          "wt": 127,
+          "jockey": "霍宏聲",
+          "claim": 0,
+          "draw": 3,
+          "trainer": "韋達",
+          "rtg": 52,
+          "rtgDelta": -2,
+          "horseWt": 1184,
+          "horseWtDelta": -12,
+          "bestTime": "1.09.26",
+          "age": 7,
+          "stakes": 0,
+          "ace": false,
+          "days": 14,
+          "gear": "B/TT"
+        },
+        {
+          "no": 5,
+          "name": "正本無敵",
+          "brand": "K418",
+          "form": "-",
+          "wt": 127,
+          "jockey": "奧爾民",
+          "claim": 0,
+          "draw": 2,
+          "trainer": "丁冠豪",
+          "rtg": 52,
+          "rtgDelta": null,
+          "horseWt": 1138,
+          "horseWtDelta": null,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 0,
+          "ace": true,
+          "days": null,
+          "gear": "H1/SR1/TT1"
+        },
+        {
+          "no": 6,
+          "name": "醒先生",
+          "brand": "L448",
+          "form": "7/4",
+          "wt": 126,
+          "jockey": "麥文堅",
+          "claim": 0,
+          "draw": 8,
+          "trainer": "姚本輝",
+          "rtg": 51,
+          "rtgDelta": -1,
+          "horseWt": 1070,
+          "horseWtDelta": 20,
+          "bestTime": "1.10.65",
+          "age": 4,
+          "stakes": 70200,
+          "ace": false,
+          "days": 42,
+          "gear": "TT"
+        },
+        {
+          "no": 7,
+          "name": "睿麗人生",
+          "brand": "L400",
+          "form": "6/10/10",
+          "wt": 123,
+          "jockey": "黎應揚",
+          "claim": 0,
+          "draw": 12,
+          "trainer": "廖康銘",
+          "rtg": 48,
+          "rtgDelta": -2,
+          "horseWt": 1051,
+          "horseWtDelta": 15,
+          "bestTime": "1.11.10",
+          "age": 4,
+          "stakes": 23400,
+          "ace": false,
+          "days": 21,
+          "gear": "BR1"
+        },
+        {
+          "no": 8,
+          "name": "鸚姿威鵡",
+          "brand": "L063",
+          "form": "9/2/9/7/7/14",
+          "wt": 121,
+          "jockey": "巫顯東",
+          "claim": 2,
+          "draw": 6,
+          "trainer": "蘇偉賢",
+          "rtg": 46,
+          "rtgDelta": 0,
+          "horseWt": 1062,
+          "horseWtDelta": 2,
+          "bestTime": "1.10.32",
+          "age": 5,
+          "stakes": 245700,
+          "ace": true,
+          "days": 21,
+          "gear": "H/P/XB/TT"
+        },
+        {
+          "no": 9,
+          "name": "天寶威威",
+          "brand": "L296",
+          "form": "2/12/6/2/13/9",
+          "wt": 120,
+          "jockey": "巴度",
+          "claim": 0,
+          "draw": 1,
+          "trainer": "徐雨石",
+          "rtg": 45,
+          "rtgDelta": 1,
+          "horseWt": 1204,
+          "horseWtDelta": -9,
+          "bestTime": "1.10.55",
+          "age": 4,
+          "stakes": 514800,
+          "ace": true,
+          "days": 21,
+          "gear": "XB/TT"
+        },
+        {
+          "no": 10,
+          "name": "士登",
+          "brand": "K358",
+          "form": "9/10/8/7/8/5",
+          "wt": 118,
+          "jockey": "杜苑欣",
+          "claim": 0,
+          "draw": 11,
+          "trainer": "巫偉傑",
+          "rtg": 43,
+          "rtgDelta": -2,
+          "horseWt": 1180,
+          "horseWtDelta": 5,
+          "bestTime": "",
+          "age": 6,
+          "stakes": 0,
+          "ace": false,
+          "days": 17,
+          "gear": "TT"
+        },
+        {
+          "no": 11,
+          "name": "朗日雪峰",
+          "brand": "J187",
+          "form": "6/2/1/11/10/11",
+          "wt": 117,
+          "jockey": "田泰安",
+          "claim": 0,
+          "draw": 7,
+          "trainer": "方嘉柏",
+          "rtg": 42,
+          "rtgDelta": 0,
+          "horseWt": 1269,
+          "horseWtDelta": 16,
+          "bestTime": "1.09.97",
+          "age": 6,
+          "stakes": 759100,
+          "ace": false,
+          "days": 21,
+          "gear": "B"
+        },
+        {
+          "no": 12,
+          "name": "快樂共濟",
+          "brand": "L049",
+          "form": "3/5/9/8/10/3",
+          "wt": 116,
+          "jockey": "希威森",
+          "claim": 0,
+          "draw": 9,
+          "trainer": "呂健威",
+          "rtg": 41,
+          "rtgDelta": 0,
+          "horseWt": 1161,
+          "horseWtDelta": 8,
+          "bestTime": "1.09.80",
+          "age": 4,
+          "stakes": 175500,
+          "ace": true,
+          "days": 14,
+          "gear": "CP/H/XB"
+        }
+      ]
+    },
+    {
+      "raceNo": 5,
+      "name": "金星讓賽",
+      "time": "20:40",
+      "surface": "草地",
+      "course": "C+3 賽道",
+      "distance": 1650,
+      "classNum": 4,
+      "className": "第四班",
+      "ratingRange": "60-40",
+      "prize": 1170000,
+      "drawKey": "RACE_5",
+      "stdTime": 100.1,
+      "runners": [
+        {
+          "no": 1,
+          "name": "部族高手",
+          "brand": "K307",
+          "form": "3/3/1/8/6/10",
+          "wt": 135,
+          "jockey": "黎應揚",
+          "claim": 0,
+          "draw": 9,
+          "trainer": "廖康銘",
+          "rtg": 60,
+          "rtgDelta": 0,
+          "horseWt": 1227,
+          "horseWtDelta": -2,
+          "bestTime": "1.39.55",
+          "age": 5,
+          "stakes": 947700,
+          "ace": true,
+          "days": 28,
+          "gear": "B/TT"
+        },
+        {
+          "no": 2,
+          "name": "傲視同群",
+          "brand": "K357",
+          "form": "7/10/11/10/8/2",
+          "wt": 133,
+          "jockey": "奧爾民",
+          "claim": 0,
+          "draw": 1,
+          "trainer": "文家良",
+          "rtg": 58,
+          "rtgDelta": -2,
+          "horseWt": 1103,
+          "horseWtDelta": 7,
+          "bestTime": "1.39.18",
+          "age": 5,
+          "stakes": 0,
+          "ace": true,
+          "days": 21,
+          "gear": "B/TT"
+        },
+        {
+          "no": 3,
+          "name": "上浦福旺",
+          "brand": "L102",
+          "form": "9/13/9/3/1/10",
+          "wt": 132,
+          "jockey": "黃智弘",
+          "claim": 3,
+          "draw": 8,
+          "trainer": "沈集成",
+          "rtg": 57,
+          "rtgDelta": -2,
+          "horseWt": 1062,
+          "horseWtDelta": 0,
+          "bestTime": "1.39.43",
+          "age": 5,
+          "stakes": 0,
+          "ace": false,
+          "days": 42,
+          "gear": "CP/TT"
+        },
+        {
+          "no": 4,
+          "name": "御登",
+          "brand": "L077",
+          "form": "10/11/14/14/14/12",
+          "wt": 125,
+          "jockey": "鍾易禮",
+          "claim": 2,
+          "draw": 10,
+          "trainer": "告東尼",
+          "rtg": 50,
+          "rtgDelta": -3,
+          "horseWt": 1123,
+          "horseWtDelta": 17,
+          "bestTime": "",
+          "age": 5,
+          "stakes": 0,
+          "ace": false,
+          "days": 28,
+          "gear": "CP/TT"
+        },
+        {
+          "no": 5,
+          "name": "有情有義",
+          "brand": "K416",
+          "form": "7/5/2/5/5/12",
+          "wt": 123,
+          "jockey": "麥文堅",
+          "claim": 0,
+          "draw": 5,
+          "trainer": "方嘉柏",
+          "rtg": 48,
+          "rtgDelta": -2,
+          "horseWt": 1178,
+          "horseWtDelta": -30,
+          "bestTime": "1.39.09",
+          "age": 5,
+          "stakes": 368550,
+          "ace": true,
+          "days": 14,
+          "gear": "V/TT"
+        },
+        {
+          "no": 6,
+          "name": "步風雷",
+          "brand": "J452",
+          "form": "2/10/3/6/8/13",
+          "wt": 122,
+          "jockey": "袁幸堯",
+          "claim": 7,
+          "draw": 4,
+          "trainer": "伍鵬志",
+          "rtg": 47,
+          "rtgDelta": 1,
+          "horseWt": 1071,
+          "horseWtDelta": 7,
+          "bestTime": "1.41.10",
+          "age": 5,
+          "stakes": 380250,
+          "ace": true,
+          "days": 14,
+          "gear": "B/TT"
+        },
+        {
+          "no": 7,
+          "name": "銳逸",
+          "brand": "L417",
+          "form": "13/10/9",
+          "wt": 122,
+          "jockey": "班德禮",
+          "claim": 0,
+          "draw": 6,
+          "trainer": "大衛希斯",
+          "rtg": 47,
+          "rtgDelta": -2,
+          "horseWt": 1208,
+          "horseWtDelta": -9,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 0,
+          "ace": true,
+          "days": 39,
+          "gear": ""
+        },
+        {
+          "no": 8,
+          "name": "奮鬥輝煌",
+          "brand": "J236",
+          "form": "5/2/9/5/4/4",
+          "wt": 120,
+          "jockey": "田泰安",
+          "claim": 0,
+          "draw": 11,
+          "trainer": "游達榮",
+          "rtg": 45,
+          "rtgDelta": 0,
+          "horseWt": 1065,
+          "horseWtDelta": -5,
+          "bestTime": "1.39.55",
+          "age": 6,
+          "stakes": 286650,
+          "ace": false,
+          "days": 28,
+          "gear": "B/TT"
+        },
+        {
+          "no": 9,
+          "name": "威力非凡",
+          "brand": "K152",
+          "form": "6/3/13/10/12/1",
+          "wt": 119,
+          "jockey": "潘明輝",
+          "claim": 0,
+          "draw": 7,
+          "trainer": "賀賢",
+          "rtg": 44,
+          "rtgDelta": -1,
+          "horseWt": 1047,
+          "horseWtDelta": 5,
+          "bestTime": "1.40.37",
+          "age": 5,
+          "stakes": 162630,
+          "ace": true,
+          "days": 14,
+          "gear": "B/TT"
+        },
+        {
+          "no": 10,
+          "name": "巴閉仔",
+          "brand": "H298",
+          "form": "3/10/7/13/7/7",
+          "wt": 117,
+          "jockey": "楊明綸",
+          "claim": 0,
+          "draw": 3,
+          "trainer": "徐雨石",
+          "rtg": 42,
+          "rtgDelta": -1,
+          "horseWt": 1040,
+          "horseWtDelta": -11,
+          "bestTime": "1.40.16",
+          "age": 7,
+          "stakes": 134550,
+          "ace": false,
+          "days": 28,
+          "gear": "CP"
+        },
+        {
+          "no": 11,
+          "name": "得意佳作",
+          "brand": "G125",
+          "form": "8/3/3/10/3/10",
+          "wt": 117,
+          "jockey": "杜苑欣",
+          "claim": 0,
+          "draw": 12,
+          "trainer": "姚本輝",
+          "rtg": 42,
+          "rtgDelta": -1,
+          "horseWt": 1106,
+          "horseWtDelta": 7,
+          "bestTime": "1.39.29",
+          "age": 8,
+          "stakes": 269100,
+          "ace": true,
+          "days": 42,
+          "gear": "TT"
+        },
+        {
+          "no": 12,
+          "name": "文采風流",
+          "brand": "L021",
+          "form": "8/7/10/5/9/10",
+          "wt": 116,
+          "jockey": "巴度",
+          "claim": 0,
+          "draw": 2,
+          "trainer": "蘇偉賢",
+          "rtg": 41,
+          "rtgDelta": -2,
+          "horseWt": 1111,
+          "horseWtDelta": 15,
+          "bestTime": "1.39.94",
+          "age": 4,
+          "stakes": 0,
+          "ace": false,
+          "days": 35,
+          "gear": "B/TT"
+        }
+      ]
+    },
+    {
+      "raceNo": 6,
+      "name": "木星讓賽",
+      "time": "21:10",
+      "surface": "草地",
+      "course": "C+3 賽道",
+      "distance": 1200,
+      "classNum": 4,
+      "className": "第四班",
+      "ratingRange": "60-40",
+      "prize": 1170000,
+      "drawKey": "RACE_6",
+      "stdTime": 69.85,
+      "runners": [
+        {
+          "no": 1,
+          "name": "非凡時刻",
+          "brand": "K275",
+          "form": "7/3/1/2/8/6",
+          "wt": 135,
+          "jockey": "袁幸堯",
+          "claim": 7,
+          "draw": 10,
+          "trainer": "伍鵬志",
+          "rtg": 59,
+          "rtgDelta": 0,
+          "horseWt": 1082,
+          "horseWtDelta": 7,
+          "bestTime": "1.10.14",
+          "age": 5,
+          "stakes": 1035450,
+          "ace": true,
+          "days": 14,
+          "gear": ""
+        },
+        {
+          "no": 2,
+          "name": "安康萬里",
+          "brand": "J158",
+          "form": "3/5/9/10/9/13",
+          "wt": 134,
+          "jockey": "霍宏聲",
+          "claim": 0,
+          "draw": 5,
+          "trainer": "呂健威",
+          "rtg": 58,
+          "rtgDelta": 0,
+          "horseWt": 1160,
+          "horseWtDelta": 3,
+          "bestTime": "1.09.15",
+          "age": 6,
+          "stakes": 199650,
+          "ace": false,
+          "days": 21,
+          "gear": "V"
+        },
+        {
+          "no": 3,
+          "name": "莊家班",
+          "brand": "L115",
+          "form": "1/2/7/8/6/5",
+          "wt": 130,
+          "jockey": "麥文堅",
+          "claim": 0,
+          "draw": 3,
+          "trainer": "沈集成",
+          "rtg": 54,
+          "rtgDelta": 6,
+          "horseWt": 1076,
+          "horseWtDelta": -1,
+          "bestTime": "1.10.07",
+          "age": 4,
+          "stakes": 965250,
+          "ace": false,
+          "days": 21,
+          "gear": "TT"
+        },
+        {
+          "no": 4,
+          "name": "逐夢想",
+          "brand": "L465",
+          "form": "14",
+          "wt": 128,
+          "jockey": "奧爾民",
+          "claim": 0,
+          "draw": 2,
+          "trainer": "桂福特",
+          "rtg": 52,
+          "rtgDelta": 0,
+          "horseWt": 1109,
+          "horseWtDelta": -28,
+          "bestTime": "",
+          "age": 3,
+          "stakes": 0,
+          "ace": false,
+          "days": 39,
+          "gear": ""
+        },
+        {
+          "no": 5,
+          "name": "勝於藍",
+          "brand": "K476",
+          "form": "6/10/3/7/8/11",
+          "wt": 126,
+          "jockey": "艾道拿",
+          "claim": 0,
+          "draw": 1,
+          "trainer": "游達榮",
+          "rtg": 50,
+          "rtgDelta": -2,
+          "horseWt": 1211,
+          "horseWtDelta": 1,
+          "bestTime": "1.10.41",
+          "age": 5,
+          "stakes": 157950,
+          "ace": false,
+          "days": 7,
+          "gear": "XB/TT"
+        },
+        {
+          "no": 6,
+          "name": "飛輪霸",
+          "brand": "K320",
+          "form": "4/8/6/10/4/7",
+          "wt": 125,
+          "jockey": "希威森",
+          "claim": 0,
+          "draw": 11,
+          "trainer": "姚本輝",
+          "rtg": 49,
+          "rtgDelta": -1,
+          "horseWt": 1145,
+          "horseWtDelta": -10,
+          "bestTime": "1.09.49",
+          "age": 5,
+          "stakes": 93600,
+          "ace": true,
+          "days": 28,
+          "gear": "TT"
+        },
+        {
+          "no": 7,
+          "name": "有你有我",
+          "brand": "H057",
+          "form": "7/1/2/9/3/14",
+          "wt": 124,
+          "jockey": "巴度",
+          "claim": 0,
+          "draw": 7,
+          "trainer": "廖康銘",
+          "rtg": 48,
+          "rtgDelta": 0,
+          "horseWt": 1010,
+          "horseWtDelta": 14,
+          "bestTime": "1.09.40",
+          "age": 8,
+          "stakes": 1035450,
+          "ace": false,
+          "days": 28,
+          "gear": "H/P/TT"
+        },
+        {
+          "no": 8,
+          "name": "鋼鐵安防",
+          "brand": "L174",
+          "form": "10/3/9/2/10/10",
+          "wt": 123,
+          "jockey": "楊明綸",
+          "claim": 0,
+          "draw": 4,
+          "trainer": "徐雨石",
+          "rtg": 47,
+          "rtgDelta": -2,
+          "horseWt": 1224,
+          "horseWtDelta": 6,
+          "bestTime": "1.10.16",
+          "age": 5,
+          "stakes": 380250,
+          "ace": false,
+          "days": 21,
+          "gear": "B"
+        },
+        {
+          "no": 9,
+          "name": "奇異歡星",
+          "brand": "K255",
+          "form": "6/8/9/4/5/3",
+          "wt": 120,
+          "jockey": "紀仁安",
+          "claim": 0,
+          "draw": 6,
+          "trainer": "方嘉柏",
+          "rtg": 44,
+          "rtgDelta": -2,
+          "horseWt": 1103,
+          "horseWtDelta": 43,
+          "bestTime": "1.10.04",
+          "age": 5,
+          "stakes": 23400,
+          "ace": false,
+          "days": 73,
+          "gear": "TT"
+        },
+        {
+          "no": 10,
+          "name": "燊輝之星",
+          "brand": "L067",
+          "form": "8/1/6/6/7/11",
+          "wt": 119,
+          "jockey": "鍾易禮",
+          "claim": 2,
+          "draw": 8,
+          "trainer": "告東尼",
+          "rtg": 43,
+          "rtgDelta": 0,
+          "horseWt": 1243,
+          "horseWtDelta": 9,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 536800,
+          "ace": true,
+          "days": 14,
+          "gear": "CP/TT"
+        },
+        {
+          "no": 11,
+          "name": "同喜",
+          "brand": "J403",
+          "form": "13/3/5/2/12/2",
+          "wt": 118,
+          "jockey": "田泰安",
+          "claim": 0,
+          "draw": 9,
+          "trainer": "韋達",
+          "rtg": 42,
+          "rtgDelta": -2,
+          "horseWt": 1110,
+          "horseWtDelta": 33,
+          "bestTime": "1.09.70",
+          "age": 6,
+          "stakes": 175500,
+          "ace": false,
+          "days": 59,
+          "gear": "CP"
+        },
+        {
+          "no": 12,
+          "name": "共同享樂",
+          "brand": "L231",
+          "form": "7/7/8/13/8/10",
+          "wt": 117,
+          "jockey": "蔡明紹",
+          "claim": 0,
+          "draw": 12,
+          "trainer": "羅富全",
+          "rtg": 41,
+          "rtgDelta": -2,
+          "horseWt": 1216,
+          "horseWtDelta": 7,
+          "bestTime": "1.11.37",
+          "age": 4,
+          "stakes": 0,
+          "ace": true,
+          "days": 21,
+          "gear": "TT"
+        }
+      ]
+    },
+    {
+      "raceNo": 7,
+      "name": "土星讓賽",
+      "time": "21:45",
+      "surface": "草地",
+      "course": "C+3 賽道",
+      "distance": 1200,
+      "classNum": 3,
+      "className": "第三班",
+      "ratingRange": "80-60",
+      "prize": 1860000,
+      "drawKey": "RACE_7",
+      "stdTime": 69.85,
+      "runners": [
+        {
+          "no": 1,
+          "name": "勇敢巨星",
+          "brand": "G268",
+          "form": "8/10/12/9/11/8",
+          "wt": 132,
+          "jockey": "何澤堯",
+          "claim": 0,
+          "draw": 6,
+          "trainer": "呂健威",
+          "rtg": 77,
+          "rtgDelta": -2,
+          "horseWt": 1097,
+          "horseWtDelta": -3,
+          "bestTime": "1.08.89",
+          "age": 8,
+          "stakes": 0,
+          "ace": false,
+          "days": 28,
+          "gear": "XB"
+        },
+        {
+          "no": 2,
+          "name": "藍美驕陽",
+          "brand": "M122",
+          "form": "-",
+          "wt": 128,
+          "jockey": "艾道拿",
+          "claim": 0,
+          "draw": 8,
+          "trainer": "伍鵬志",
+          "rtg": 73,
+          "rtgDelta": null,
+          "horseWt": 1085,
+          "horseWtDelta": null,
+          "bestTime": "",
+          "age": 3,
+          "stakes": 0,
+          "ace": false,
+          "days": null,
+          "gear": ""
+        },
+        {
+          "no": 3,
+          "name": "乘數表",
+          "brand": "K352",
+          "form": "11/8/4/5/5/6",
+          "wt": 124,
+          "jockey": "麥文堅",
+          "claim": 0,
+          "draw": 9,
+          "trainer": "羅富全",
+          "rtg": 69,
+          "rtgDelta": -2,
+          "horseWt": 1138,
+          "horseWtDelta": -8,
+          "bestTime": "1.09.49",
+          "age": 4,
+          "stakes": 176700,
+          "ace": true,
+          "days": 21,
+          "gear": "V"
+        },
+        {
+          "no": 4,
+          "name": "家樂龍駒",
+          "brand": "H396",
+          "form": "8/5/5/9/8/10",
+          "wt": 122,
+          "jockey": "黃寶妮",
+          "claim": 7,
+          "draw": 5,
+          "trainer": "賀賢",
+          "rtg": 67,
+          "rtgDelta": -2,
+          "horseWt": 1064,
+          "horseWtDelta": 5,
+          "bestTime": "1.09.08",
+          "age": 7,
+          "stakes": 130200,
+          "ace": false,
+          "days": 35,
+          "gear": "XB"
+        },
+        {
+          "no": 5,
+          "name": "快活英雄",
+          "brand": "J346",
+          "form": "6/8/9/3/11/5",
+          "wt": 121,
+          "jockey": "紀仁安",
+          "claim": 0,
+          "draw": 11,
+          "trainer": "黎昭昇",
+          "rtg": 66,
+          "rtgDelta": -1,
+          "horseWt": 1211,
+          "horseWtDelta": 9,
+          "bestTime": "1.09.33",
+          "age": 6,
+          "stakes": 316200,
+          "ace": true,
+          "days": 21,
+          "gear": "B/TT"
+        },
+        {
+          "no": 6,
+          "name": "唯美動人",
+          "brand": "M064",
+          "form": "-",
+          "wt": 120,
+          "jockey": "潘明輝",
+          "claim": 0,
+          "draw": 2,
+          "trainer": "蔡約翰",
+          "rtg": 65,
+          "rtgDelta": null,
+          "horseWt": 1129,
+          "horseWtDelta": null,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 0,
+          "ace": false,
+          "days": null,
+          "gear": "XB-/TT-"
+        },
+        {
+          "no": 7,
+          "name": "烈焰光芒",
+          "brand": "L142",
+          "form": "7/2/1/1/5/3",
+          "wt": 119,
+          "jockey": "杜苑欣",
+          "claim": 0,
+          "draw": 4,
+          "trainer": "韋達",
+          "rtg": 64,
+          "rtgDelta": 0,
+          "horseWt": 1117,
+          "horseWtDelta": 10,
+          "bestTime": "1.09.18",
+          "age": 4,
+          "stakes": 1045800,
+          "ace": true,
+          "days": 49,
+          "gear": "B/XB"
+        },
+        {
+          "no": 8,
+          "name": "喵喵怪",
+          "brand": "J487",
+          "form": "3/3/7/1/2/6",
+          "wt": 118,
+          "jockey": "蔡明紹",
+          "claim": 0,
+          "draw": 1,
+          "trainer": "巫偉傑",
+          "rtg": 63,
+          "rtgDelta": 0,
+          "horseWt": 1098,
+          "horseWtDelta": -3,
+          "bestTime": "1.09.42",
+          "age": 6,
+          "stakes": 427800,
+          "ace": false,
+          "days": 35,
+          "gear": "V/TT"
+        },
+        {
+          "no": 9,
+          "name": "北地烈馬",
+          "brand": "J488",
+          "form": "12/14/10/11/6/1",
+          "wt": 118,
+          "jockey": "鍾易禮",
+          "claim": 2,
+          "draw": 10,
+          "trainer": "葉楚航",
+          "rtg": 63,
+          "rtgDelta": -2,
+          "horseWt": 1154,
+          "horseWtDelta": 11,
+          "bestTime": "1.09.55",
+          "age": 5,
+          "stakes": 0,
+          "ace": false,
+          "days": 70,
+          "gear": "TT"
+        },
+        {
+          "no": 10,
+          "name": "明德輝煌",
+          "brand": "L298",
+          "form": "3/1/2/2/2/4",
+          "wt": 118,
+          "jockey": "袁幸堯",
+          "claim": 7,
+          "draw": 7,
+          "trainer": "姚本輝",
+          "rtg": 63,
+          "rtgDelta": 1,
+          "horseWt": 1076,
+          "horseWtDelta": 12,
+          "bestTime": "1.09.99",
+          "age": 4,
+          "stakes": 1360500,
+          "ace": false,
+          "days": 35,
+          "gear": "TT"
+        },
+        {
+          "no": 11,
+          "name": "從化之星",
+          "brand": "L337",
+          "form": "10/3/9/3",
+          "wt": 117,
+          "jockey": "田泰安",
+          "claim": 0,
+          "draw": 12,
+          "trainer": "桂福特",
+          "rtg": 62,
+          "rtgDelta": -2,
+          "horseWt": 1105,
+          "horseWtDelta": -10,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 427800,
+          "ace": true,
+          "days": 24,
+          "gear": ""
+        },
+        {
+          "no": 12,
+          "name": "高速婆婆",
+          "brand": "M036",
+          "form": "9/12",
+          "wt": 117,
+          "jockey": "奧璇璧",
+          "claim": 0,
+          "draw": 3,
+          "trainer": "方嘉柏",
+          "rtg": 62,
+          "rtgDelta": -2,
+          "horseWt": 1270,
+          "horseWtDelta": -7,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 0,
+          "ace": false,
+          "days": 45,
+          "gear": "TT"
+        }
+      ]
+    },
+    {
+      "raceNo": 8,
+      "name": "土星讓賽",
+      "time": "22:15",
+      "surface": "草地",
+      "course": "C+3 賽道",
+      "distance": 1200,
+      "classNum": 3,
+      "className": "第三班",
+      "ratingRange": "80-60",
+      "prize": 1860000,
+      "drawKey": "RACE_8",
+      "stdTime": 69.85,
+      "runners": [
+        {
+          "no": 1,
+          "name": "驕陽雄心",
+          "brand": "K553",
+          "form": "9/1/1/2/1/3",
+          "wt": 132,
+          "jockey": "黎應揚",
+          "claim": 0,
+          "draw": 12,
+          "trainer": "沈集成",
+          "rtg": 76,
+          "rtgDelta": 0,
+          "horseWt": 1065,
+          "horseWtDelta": 19,
+          "bestTime": "1.09.41",
+          "age": 4,
+          "stakes": 2473800,
+          "ace": true,
+          "days": 14,
+          "gear": "CP/TT"
+        },
+        {
+          "no": 2,
+          "name": "粵港資駒",
+          "brand": "L033",
+          "form": "4/2/5/7/8/2",
+          "wt": 127,
+          "jockey": "霍宏聲",
+          "claim": 0,
+          "draw": 1,
+          "trainer": "游達榮",
+          "rtg": 71,
+          "rtgDelta": 0,
+          "horseWt": 1109,
+          "horseWtDelta": -7,
+          "bestTime": "1.09.36",
+          "age": 5,
+          "stakes": 502200,
+          "ace": false,
+          "days": 35,
+          "gear": "B/TT"
+        },
+        {
+          "no": 3,
+          "name": "武明",
+          "brand": "L553",
+          "form": "7/14",
+          "wt": 123,
+          "jockey": "何澤堯",
+          "claim": 0,
+          "draw": 5,
+          "trainer": "伍鵬志",
+          "rtg": 67,
+          "rtgDelta": 0,
+          "horseWt": 1094,
+          "horseWtDelta": 8,
+          "bestTime": "1.10.75",
+          "age": 4,
+          "stakes": 0,
+          "ace": false,
+          "days": 21,
+          "gear": "B"
+        },
+        {
+          "no": 4,
+          "name": "利高八斗",
+          "brand": "K542",
+          "form": "2/4/7/1/2/2",
+          "wt": 122,
+          "jockey": "紀仁安",
+          "claim": 0,
+          "draw": 3,
+          "trainer": "姚本輝",
+          "rtg": 66,
+          "rtgDelta": 1,
+          "horseWt": 1122,
+          "horseWtDelta": 17,
+          "bestTime": "1.09.92",
+          "age": 4,
+          "stakes": 502200,
+          "ace": false,
+          "days": 42,
+          "gear": "B/TT"
+        },
+        {
+          "no": 5,
+          "name": "活力高球",
+          "brand": "L522",
+          "form": "8",
+          "wt": 121,
+          "jockey": "班德禮",
+          "claim": 0,
+          "draw": 7,
+          "trainer": "羅富全",
+          "rtg": 65,
+          "rtgDelta": 0,
+          "horseWt": 1134,
+          "horseWtDelta": 1,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 0,
+          "ace": false,
+          "days": 45,
+          "gear": "H/TT"
+        },
+        {
+          "no": 6,
+          "name": "賀長勝",
+          "brand": "L529",
+          "form": "8/6",
+          "wt": 121,
+          "jockey": "潘明輝",
+          "claim": 0,
+          "draw": 2,
+          "trainer": "賀賢",
+          "rtg": 65,
+          "rtgDelta": 0,
+          "horseWt": 1155,
+          "horseWtDelta": 5,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 37200,
+          "ace": true,
+          "days": 24,
+          "gear": ""
+        },
+        {
+          "no": 7,
+          "name": "電光高昇",
+          "brand": "L375",
+          "form": "10/10/5/6",
+          "wt": 121,
+          "jockey": "蔡明紹",
+          "claim": 0,
+          "draw": 6,
+          "trainer": "韋達",
+          "rtg": 65,
+          "rtgDelta": -2,
+          "horseWt": 1123,
+          "horseWtDelta": 10,
+          "bestTime": "1.10.28",
+          "age": 4,
+          "stakes": 0,
+          "ace": false,
+          "days": 35,
+          "gear": "XB-"
+        },
+        {
+          "no": 8,
+          "name": "運來至寶",
+          "brand": "L543",
+          "form": "-",
+          "wt": 120,
+          "jockey": "鍾易禮",
+          "claim": 2,
+          "draw": 4,
+          "trainer": "蘇偉賢",
+          "rtg": 64,
+          "rtgDelta": null,
+          "horseWt": 1087,
+          "horseWtDelta": null,
+          "bestTime": "",
+          "age": 4,
+          "stakes": 0,
+          "ace": false,
+          "days": null,
+          "gear": "TT1"
+        },
+        {
+          "no": 9,
+          "name": "假面勇士",
+          "brand": "L518",
+          "form": "8/3/3",
+          "wt": 120,
+          "jockey": "巴度",
+          "claim": 0,
+          "draw": 9,
+          "trainer": "甘敏斯",
+          "rtg": 64,
+          "rtgDelta": -1,
+          "horseWt": 1046,
+          "horseWtDelta": 1,
+          "bestTime": "1.10.10",
+          "age": 4,
+          "stakes": 427800,
+          "ace": true,
+          "days": 21,
+          "gear": "CP/XB"
+        },
+        {
+          "no": 10,
+          "name": "大樹萃星",
+          "brand": "L403",
+          "form": "-",
+          "wt": 120,
+          "jockey": "杜苑欣",
+          "claim": 0,
+          "draw": 8,
+          "trainer": "桂福特",
+          "rtg": 64,
+          "rtgDelta": null,
+          "horseWt": 1199,
+          "horseWtDelta": null,
+          "bestTime": "",
+          "age": 5,
+          "stakes": 0,
+          "ace": false,
+          "days": null,
+          "gear": "B-/TT"
+        },
+        {
+          "no": 11,
+          "name": "名駿極兔",
+          "brand": "M032",
+          "form": "14/11",
+          "wt": 119,
+          "jockey": "黃寶妮",
+          "claim": 7,
+          "draw": 11,
+          "trainer": "告東尼",
+          "rtg": 63,
+          "rtgDelta": -2,
+          "horseWt": 1083,
+          "horseWtDelta": 5,
+          "bestTime": "",
+          "age": 5,
+          "stakes": 0,
+          "ace": false,
+          "days": 24,
+          "gear": "TT"
+        },
+        {
+          "no": 12,
+          "name": "價值傳承",
+          "brand": "L170",
+          "form": "3/6/5/8/6/4",
+          "wt": 118,
+          "jockey": "田泰安",
+          "claim": 0,
+          "draw": 10,
+          "trainer": "葉楚航",
+          "rtg": 62,
+          "rtgDelta": 1,
+          "horseWt": 1140,
+          "horseWtDelta": 6,
+          "bestTime": "1.09.51",
+          "age": 5,
+          "stakes": 316200,
+          "ace": false,
+          "days": 28,
+          "gear": "B"
+        }
+      ]
+    },
+    {
+      "raceNo": 9,
+      "name": "海王星讓賽",
+      "time": "22:50",
+      "surface": "草地",
+      "course": "C+3 賽道",
+      "distance": 1650,
+      "classNum": 2,
+      "className": "第二班",
+      "ratingRange": "100-75",
+      "prize": 3120000,
+      "drawKey": "RACE_9",
+      "stdTime": 100.1,
+      "runners": [
+        {
+          "no": 1,
+          "name": "喜蓮勇感",
+          "brand": "H215",
+          "form": "7/2/3/9/11/5",
+          "wt": 135,
+          "jockey": "黃智弘",
+          "claim": 3,
+          "draw": 9,
+          "trainer": "沈集成",
+          "rtg": 96,
+          "rtgDelta": 0,
+          "horseWt": 1296,
+          "horseWtDelta": 20,
+          "bestTime": "1.38.18",
+          "age": 6,
+          "stakes": 1014000,
+          "ace": false,
+          "days": 42,
+          "gear": "B/TT"
+        },
+        {
+          "no": 2,
+          "name": "包裝福星",
+          "brand": "J454",
+          "form": "1/6/5/6/4/1",
+          "wt": 135,
+          "jockey": "班德禮",
+          "claim": 0,
+          "draw": 5,
+          "trainer": "呂健威",
+          "rtg": 96,
+          "rtgDelta": 6,
+          "horseWt": 1117,
+          "horseWtDelta": 22,
+          "bestTime": "1.38.67",
+          "age": 6,
+          "stakes": 1809600,
+          "ace": false,
+          "days": 42,
+          "gear": "XB"
+        },
+        {
+          "no": 3,
+          "name": "精英雄心",
+          "brand": "J136",
+          "form": "9/9/2/1/9/2",
+          "wt": 130,
+          "jockey": "黎應揚",
+          "claim": 0,
+          "draw": 6,
+          "trainer": "廖康銘",
+          "rtg": 91,
+          "rtgDelta": -1,
+          "horseWt": 1238,
+          "horseWtDelta": -2,
+          "bestTime": "",
+          "age": 6,
+          "stakes": 655200,
+          "ace": false,
+          "days": 17,
+          "gear": "B/XB"
+        },
+        {
+          "no": 4,
+          "name": "極光之子",
+          "brand": "L110",
+          "form": "4/5/5/1/1/1",
+          "wt": 128,
+          "jockey": "麥文堅",
+          "claim": 0,
+          "draw": 12,
+          "trainer": "伍鵬志",
+          "rtg": 89,
+          "rtgDelta": -1,
+          "horseWt": 1067,
+          "horseWtDelta": 10,
+          "bestTime": "1.39.90",
+          "age": 4,
+          "stakes": 3690600,
+          "ace": false,
+          "days": 14,
+          "gear": "TT"
+        },
+        {
+          "no": 5,
+          "name": "幸運派彩",
+          "brand": "K313",
+          "form": "2/1/3/4/1/2",
+          "wt": 125,
+          "jockey": "巴度",
+          "claim": 0,
+          "draw": 1,
+          "trainer": "徐雨石",
+          "rtg": 86,
+          "rtgDelta": 2,
+          "horseWt": 1178,
+          "horseWtDelta": 19,
+          "bestTime": "1.38.52",
+          "age": 5,
+          "stakes": 3309950,
+          "ace": true,
+          "days": 14,
+          "gear": "TT"
+        },
+        {
+          "no": 6,
+          "name": "時時勇進",
+          "brand": "M208",
+          "form": "-",
+          "wt": 124,
+          "jockey": "田泰安",
+          "claim": 0,
+          "draw": 2,
+          "trainer": "告東尼",
+          "rtg": 85,
+          "rtgDelta": null,
+          "horseWt": 1005,
+          "horseWtDelta": null,
+          "bestTime": "",
+          "age": 3,
+          "stakes": 0,
+          "ace": false,
+          "days": null,
+          "gear": "TT"
+        },
+        {
+          "no": 7,
+          "name": "一生好彩",
+          "brand": "K114",
+          "form": "8/2/1/5/3/7",
+          "wt": 123,
+          "jockey": "潘明輝",
+          "claim": 0,
+          "draw": 4,
+          "trainer": "廖康銘",
+          "rtg": 84,
+          "rtgDelta": 0,
+          "horseWt": 1229,
+          "horseWtDelta": 10,
+          "bestTime": "1.39.70",
+          "age": 5,
+          "stakes": 2088850,
+          "ace": false,
+          "days": 14,
+          "gear": "XB"
+        },
+        {
+          "no": 8,
+          "name": "一起美麗",
+          "brand": "J260",
+          "form": "10/8/11/12/2/6",
+          "wt": 120,
+          "jockey": "蔡明紹",
+          "claim": 0,
+          "draw": 8,
+          "trainer": "蔡約翰",
+          "rtg": 81,
+          "rtgDelta": -2,
+          "horseWt": 1229,
+          "horseWtDelta": -11,
+          "bestTime": "1.39.03",
+          "age": 6,
+          "stakes": 0,
+          "ace": false,
+          "days": 10,
+          "gear": ""
+        },
+        {
+          "no": 9,
+          "name": "觀眾之力",
+          "brand": "K107",
+          "form": "6/10/1/2/2/1",
+          "wt": 120,
+          "jockey": "奧璇璧",
+          "claim": 0,
+          "draw": 7,
+          "trainer": "方嘉柏",
+          "rtg": 81,
+          "rtgDelta": 0,
+          "horseWt": 1108,
+          "horseWtDelta": -4,
+          "bestTime": "",
+          "age": 5,
+          "stakes": 1489000,
+          "ace": false,
+          "days": 17,
+          "gear": "TT"
+        },
+        {
+          "no": 10,
+          "name": "海上大軍",
+          "brand": "L187",
+          "form": "11/12/10/8/4/1",
+          "wt": 119,
+          "jockey": "楊明綸",
+          "claim": 0,
+          "draw": 10,
+          "trainer": "蔡約翰",
+          "rtg": 80,
+          "rtgDelta": -2,
+          "horseWt": 1005,
+          "horseWtDelta": 4,
+          "bestTime": "1.41.00",
+          "age": 4,
+          "stakes": 0,
+          "ace": false,
+          "days": 14,
+          "gear": "H"
+        },
+        {
+          "no": 11,
+          "name": "至尊瑰寶",
+          "brand": "K258",
+          "form": "6/11/5/3/8/11",
+          "wt": 119,
+          "jockey": "杜苑欣",
+          "claim": 0,
+          "draw": 11,
+          "trainer": "羅富全",
+          "rtg": 80,
+          "rtgDelta": -2,
+          "horseWt": 1140,
+          "horseWtDelta": 14,
+          "bestTime": "1.39.40",
+          "age": 4,
+          "stakes": 161800,
+          "ace": false,
+          "days": 42,
+          "gear": ""
+        },
+        {
+          "no": 12,
+          "name": "盈好威楓",
+          "brand": "K131",
+          "form": "1/2/4/3/3/11",
+          "wt": 118,
+          "jockey": "紀仁安",
+          "claim": 0,
+          "draw": 3,
+          "trainer": "姚本輝",
+          "rtg": 79,
+          "rtgDelta": 6,
+          "horseWt": 1122,
+          "horseWtDelta": 2,
+          "bestTime": "1.38.36",
+          "age": 6,
+          "stakes": 1937250,
+          "ace": false,
+          "days": 21,
+          "gear": "B"
+        }
+      ]
+    }
+  ]
+}

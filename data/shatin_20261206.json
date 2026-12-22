@@ -1,0 +1,318 @@
+{
+  "meetingDate": "2026-12-06",
+  "venue": "沙田",
+  "dayOfWeek": "星期日",
+  "seasonStatsAsOf": "2026-11-29",
+  "jockeyStats": {
+    "潘頓": {"en":"Z Purton","w":43,"p2":25,"p3":26,"runs":185,"stakes":57068250},
+    "周俊樂": {"en":"C L Chau","w":23,"p2":15,"p3":11,"runs":169,"stakes":32172325},
+    "何澤堯": {"en":"C Y Ho","w":20,"p2":18,"p3":19,"runs":164,"stakes":28453975},
+    "袁幸堯": {"en":"H Y Yuen","w":20,"p2":13,"p3":8,"runs":144,"stakes":23489125},
+    "艾兆禮": {"en":"A Atzeni","w":17,"p2":15,"p3":18,"runs":193,"stakes":26530775},
+    "巴度": {"en":"A Badel","w":14,"p2":9,"p3":17,"runs":152,"stakes":21335950},
+    "梁家俊": {"en":"K C Leung","w":12,"p2":15,"p3":12,"runs":170,"stakes":17873325},
+    "奧爾民": {"en":"J Orman","w":12,"p2":12,"p3":13,"runs":146,"stakes":17349825},
+    "黃智弘": {"en":"E C W Wong","w":11,"p2":5,"p3":1,"runs":87,"stakes":12116000},
+    "田泰安": {"en":"K Teetan","w":10,"p2":22,"p3":17,"runs":167,"stakes":25032075},
+    "霍宏聲": {"en":"L Ferraris","w":9,"p2":8,"p3":16,"runs":128,"stakes":17205275},
+    "艾道拿": {"en":"B Avdulla","w":7,"p2":12,"p3":9,"runs":126,"stakes":15982650},
+    "潘明輝": {"en":"M F Poon","w":6,"p2":15,"p3":12,"runs":150,"stakes":14582850},
+    "班德禮": {"en":"H Bentley","w":6,"p2":7,"p3":9,"runs":130,"stakes":12457025},
+    "楊明綸": {"en":"M L Yeung","w":5,"p2":8,"p3":11,"runs":139,"stakes":9416875},
+    "蔡明紹": {"en":"M Chadwick","w":4,"p2":9,"p3":2,"runs":112,"stakes":9238550},
+    "鍾易禮": {"en":"Y L Chung","w":4,"p2":6,"p3":6,"runs":85,"stakes":6613375},
+    "麥文堅": {"en":"D B McMonagle","w":4,"p2":0,"p3":0,"runs":21,"stakes":3993750},
+    "巫顯東": {"en":"H T Mo","w":3,"p2":2,"p3":1,"runs":67,"stakes":3416300},
+    "希威森": {"en":"L Hewitson","w":2,"p2":5,"p3":11,"runs":114,"stakes":6322900},
+    "金誠剛": {"en":"R Kingscote","w":2,"p2":5,"p3":9,"runs":122,"stakes":4808175},
+    "黃寶妮": {"en":"P N Wong","w":1,"p2":6,"p3":7,"runs":91,"stakes":4665850},
+    "布文": {"en":"H Bowman","w":1,"p2":1,"p3":0,"runs":7,"stakes":897400},
+    "奧璇璧": {"en":"S Osborne","w":0,"p2":3,"p3":0,"runs":40,"stakes":2154800},
+    "杜苑欣": {"en":"H Doyle","w":0,"p2":0,"p3":0,"runs":0,"stakes":0,"guestPriorWin":0.115,"guestPriorPlace":0.30},
+    "紀仁安": {"en":"M Guyon","w":0,"p2":0,"p3":0,"runs":0,"stakes":0,"guestPriorWin":0.125,"guestPriorPlace":0.32},
+    "黎應揚": {"en":"R Ryan","w":0,"p2":0,"p3":0,"runs":0,"stakes":0,"guestPriorWin":0.115,"guestPriorPlace":0.30}
+  },
+  "trainerStats": {
+    "方嘉柏": {"w":20,"p2":10,"p3":7,"runs":158,"stakes":23328775},
+    "伍鵬志": {"w":19,"p2":13,"p3":11,"runs":138,"stakes":25009200},
+    "沈集成": {"w":16,"p2":15,"p3":9,"runs":168,"stakes":24536300},
+    "游達榮": {"w":15,"p2":16,"p3":11,"runs":139,"stakes":26382600},
+    "巫偉傑": {"w":15,"p2":12,"p3":14,"runs":150,"stakes":22364950},
+    "姚本輝": {"w":14,"p2":18,"p3":12,"runs":150,"stakes":22262575},
+    "大衛希斯": {"w":14,"p2":11,"p3":16,"runs":166,"stakes":24125175},
+    "呂健威": {"w":13,"p2":16,"p3":19,"runs":139,"stakes":29340775},
+    "賀賢": {"w":12,"p2":14,"p3":11,"runs":116,"stakes":17033675},
+    "蔡約翰": {"w":12,"p2":9,"p3":7,"runs":136,"stakes":19029375},
+    "廖康銘": {"w":11,"p2":13,"p3":22,"runs":149,"stakes":24402750},
+    "羅富全": {"w":11,"p2":7,"p3":12,"runs":142,"stakes":18894950},
+    "文家良": {"w":11,"p2":7,"p3":9,"runs":124,"stakes":12767675},
+    "告東尼": {"w":10,"p2":15,"p3":14,"runs":175,"stakes":17959150},
+    "徐雨石": {"w":10,"p2":8,"p3":11,"runs":149,"stakes":13649225},
+    "韋達": {"w":8,"p2":13,"p3":7,"runs":133,"stakes":12271175},
+    "鄭俊偉": {"w":8,"p2":6,"p3":8,"runs":92,"stakes":8311800},
+    "蘇偉賢": {"w":7,"p2":6,"p3":10,"runs":129,"stakes":10274925},
+    "黎昭昇": {"w":6,"p2":13,"p3":7,"runs":136,"stakes":10221425},
+    "甘敏斯": {"w":6,"p2":5,"p3":8,"runs":52,"stakes":7767825},
+    "葉楚航": {"w":3,"p2":6,"p3":5,"runs":111,"stakes":5330275},
+    "桂福特": {"w":2,"p2":9,"p3":14,"runs":111,"stakes":8707900},
+    "丁冠豪": {"w":2,"p2":4,"p3":1,"runs":59,"stakes":2812525}
+  },
+  "drawStats": {
+    "AWT_1200": {
+      "label": "沙田全天候 1200米 (近三季)",
+      "favWin": 32, "favPlace": 63,
+      "draws": {
+        "1":{"win":9,"place":23},"2":{"win":13,"place":32},"3":{"win":11,"place":33},"4":{"win":19,"place":32},
+        "5":{"win":5,"place":25},"6":{"win":13,"place":31},"7":{"win":7,"place":22},"8":{"win":5,"place":24},
+        "9":{"win":2,"place":22},"10":{"win":11,"place":26},"11":{"win":5,"place":18},"12":{"win":2,"place":18}
+      }
+    },
+    "AWT_1650": {
+      "label": "沙田全天候 1650米 (近三季)",
+      "favWin": 23, "favPlace": 61,
+      "draws": {
+        "1":{"win":9,"place":31},"2":{"win":9,"place":27},"3":{"win":11,"place":19},"4":{"win":8,"place":25},
+        "5":{"win":7,"place":25},"6":{"win":12,"place":31},"7":{"win":11,"place":30},"8":{"win":3,"place":24},
+        "9":{"win":8,"place":25},"10":{"win":7,"place":21},"11":{"win":7,"place":18},"12":{"win":5,"place":17},
+        "13":{"win":5,"place":14},"14":{"win":2,"place":9}
+      }
+    },
+    "TURF_C3_1200": {
+      "label": "沙田草地 C+3 1200米 (近三季)",
+      "favWin": 41, "favPlace": 67,
+      "draws": {
+        "1":{"win":9,"place":39},"2":{"win":16,"place":29},"3":{"win":9,"place":39},"4":{"win":8,"place":29},
+        "5":{"win":8,"place":28},"6":{"win":7,"place":19},"7":{"win":5,"place":25},"8":{"win":11,"place":19},
+        "9":{"win":7,"place":16},"10":{"win":8,"place":21},"11":{"win":10,"place":25},"12":{"win":5,"place":20}
+      }
+    },
+    "TURF_C3_1400": {
+      "label": "沙田草地 C+3 1400米 (近三季)",
+      "favWin": 27, "favPlace": 67,
+      "draws": {
+        "1":{"win":9,"place":26},"2":{"win":6,"place":31},"3":{"win":10,"place":26},"4":{"win":12,"place":27},
+        "5":{"win":5,"place":23},"6":{"win":9,"place":27},"7":{"win":9,"place":21},"8":{"win":6,"place":25},
+        "9":{"win":7,"place":16},"10":{"win":4,"place":19},"11":{"win":8,"place":24},"12":{"win":6,"place":15},
+        "13":{"win":3,"place":11},"14":{"win":9,"place":14}
+      }
+    },
+    "TURF_C3_1000": {
+      "label": "沙田草地 C+3 1000米 (近三季)",
+      "favWin": 27, "favPlace": 55,
+      "draws": {
+        "1":{"win":5,"place":18},"2":{"win":5,"place":24},"3":{"win":0,"place":9},"4":{"win":18,"place":27},
+        "5":{"win":0,"place":18},"6":{"win":14,"place":32},"7":{"win":23,"place":41},"8":{"win":10,"place":19},
+        "9":{"win":10,"place":14},"10":{"win":0,"place":25},"11":{"win":11,"place":11},"12":{"win":5,"place":26},
+        "13":{"win":5,"place":26},"14":{"win":6,"place":29}
+      }
+    }
+  },
+  "standardTimes": {
+    "AWT_1200_2": 68.45, "AWT_1200_3": 68.75, "AWT_1200_4": 69.05, "AWT_1200_5": 69.40,
+    "AWT_1650_3": 98.45, "AWT_1650_4": 98.95, "AWT_1650_5": 99.45,
+    "TURF_C3_1000_3": 56.35, "TURF_C3_1200_4": 69.25,
+    "TURF_C3_1400_3": 81.55, "TURF_C3_1400_4": 81.85
+  },
+  "races": [
+    {
+      "raceNo": 1, "name": "亞士厘讓賽", "time": "12:45", "surface": "全天候跑道", "course": "泥地", "distance": 1200, "classNum": 5, "className": "第五班", "ratingRange": "40-0", "prize": 875000, "drawKey": "AWT_1200", "stdTime": 69.40,
+      "runners": [
+        {"no":1,"name":"銀亮濠俠","brand":"J532","form":"3/1/7/4/2/4","wt":135,"jockey":"袁幸堯","claim":7,"draw":5,"trainer":"徐雨石","rtg":39,"rtgDelta":0,"horseWt":1093,"horseWtDelta":4,"bestTime":"1.08.93","age":7,"stakes":643125,"ace":true,"days":28,"gear":"V"},
+        {"no":2,"name":"前衛火影","brand":"K103","form":"12/12/10/11/10/8","wt":133,"jockey":"黎應揚","claim":0,"draw":2,"trainer":"丁冠豪","rtg":37,"rtgDelta":-3,"horseWt":1093,"horseWtDelta":21,"bestTime":"","age":5,"stakes":0,"ace":false,"days":179,"gear":"B-/TT"},
+        {"no":3,"name":"暴風一族","brand":"K104","form":"6/6/7/8/4/7","wt":131,"jockey":"田泰安","claim":0,"draw":10,"trainer":"桂福特","rtg":35,"rtgDelta":-2,"horseWt":1141,"horseWtDelta":6,"bestTime":"","age":5,"stakes":35000,"ace":true,"days":32,"gear":"B2"},
+        {"no":4,"name":"安定神駒","brand":"L059","form":"6/11/8/6/4/12","wt":131,"jockey":"周俊樂","claim":2,"draw":3,"trainer":"廖康銘","rtg":35,"rtgDelta":-2,"horseWt":1132,"horseWtDelta":0,"bestTime":"","age":5,"stakes":17500,"ace":true,"days":25,"gear":"B/TT"},
+        {"no":5,"name":"大浪園田","brand":"K209","form":"4/3/1/14/13/9","wt":131,"jockey":"梁家俊","claim":0,"draw":11,"trainer":"鄭俊偉","rtg":35,"rtgDelta":0,"horseWt":1080,"horseWtDelta":7,"bestTime":"1.09.27","age":6,"stakes":643125,"ace":true,"days":28,"gear":"XB"},
+        {"no":6,"name":"勇者無敵","brand":"K217","form":"6/4/2/12/6/7","wt":128,"jockey":"紀仁安","claim":0,"draw":4,"trainer":"韋達","rtg":32,"rtgDelta":-2,"horseWt":1095,"horseWtDelta":0,"bestTime":"1.09.09","age":5,"stakes":253750,"ace":true,"days":28,"gear":"SR-/CP2/TT"},
+        {"no":7,"name":"爆熱","brand":"G368","form":"2/7/7/3/5/2","wt":127,"jockey":"艾兆禮","claim":0,"draw":12,"trainer":"告東尼","rtg":31,"rtgDelta":1,"horseWt":1099,"horseWtDelta":-9,"bestTime":"1.08.88","age":7,"stakes":183750,"ace":true,"days":14,"gear":"B/TT"},
+        {"no":8,"name":"勝在當下","brand":"K532","form":"9/6/12/9/9/4","wt":127,"jockey":"杜苑欣","claim":0,"draw":7,"trainer":"羅富全","rtg":31,"rtgDelta":-2,"horseWt":1109,"horseWtDelta":3,"bestTime":"","age":5,"stakes":17500,"ace":false,"days":25,"gear":"B-/PC1"},
+        {"no":9,"name":"多彩多姿","brand":"J312","form":"2/5/4/9/9/2","wt":126,"jockey":"奧爾民","claim":0,"draw":1,"trainer":"蘇偉賢","rtg":30,"rtgDelta":1,"horseWt":1166,"horseWtDelta":10,"bestTime":"1.09.05","age":6,"stakes":266875,"ace":true,"days":39,"gear":"XB/CP2/TT"},
+        {"no":10,"name":"猛將兄","brand":"K089","form":"8/3/9/14/5/5","wt":126,"jockey":"金誠剛","claim":0,"draw":9,"trainer":"黎昭昇","rtg":30,"rtgDelta":-2,"horseWt":1145,"horseWtDelta":14,"bestTime":"1.08.99","age":6,"stakes":131250,"ace":true,"days":28,"gear":"B"},
+        {"no":11,"name":"幸運福星","brand":"K073","form":"11/3/8/5/7/11","wt":125,"jockey":"巴度","claim":0,"draw":6,"trainer":"巫偉傑","rtg":29,"rtgDelta":-2,"horseWt":1098,"horseWtDelta":-2,"bestTime":"1.11.24","age":5,"stakes":0,"ace":true,"days":32,"gear":"TT"},
+        {"no":12,"name":"不勞而獲","brand":"K377","form":"13/9/8/11/6/14","wt":117,"jockey":"楊明綸","claim":0,"draw":8,"trainer":"葉楚航","rtg":21,"rtgDelta":-2,"horseWt":1110,"horseWtDelta":-1,"bestTime":"1.09.41","age":4,"stakes":0,"ace":true,"days":22,"gear":"TT"}
+      ]
+    },
+    {
+      "raceNo": 2, "name": "金馬倫讓賽", "time": "13:15", "surface": "全天候跑道", "course": "泥地", "distance": 1650, "classNum": 5, "className": "第五班", "ratingRange": "40-0", "prize": 875000, "drawKey": "AWT_1650", "stdTime": 99.45,
+      "runners": [
+        {"no":1,"name":"顏色的顏","brand":"L054","form":"11/8/8/9/4/13","wt":135,"jockey":"霍宏聲","claim":0,"draw":1,"trainer":"韋達","rtg":40,"rtgDelta":-3,"horseWt":1154,"horseWtDelta":-8,"bestTime":"1.39.20","age":5,"stakes":0,"ace":false,"days":28,"gear":"B"},
+        {"no":2,"name":"保羅輝煌","brand":"K524","form":"4/2/9/14/4/8","wt":135,"jockey":"袁幸堯","claim":7,"draw":11,"trainer":"羅富全","rtg":40,"rtgDelta":0,"horseWt":1184,"horseWtDelta":5,"bestTime":"1.38.81","age":5,"stakes":298200,"ace":false,"days":22,"gear":"B"},
+        {"no":3,"name":"光輝歲月","brand":"J508","form":"1/5/6/9/3/8","wt":135,"jockey":"周俊樂","claim":2,"draw":8,"trainer":"游達榮","rtg":40,"rtgDelta":7,"horseWt":1130,"horseWtDelta":13,"bestTime":"1.39.00","age":5,"stakes":538125,"ace":false,"days":22,"gear":"B/TT"},
+        {"no":4,"name":"我最好","brand":"K502","form":"12/1/3/7/6/4","wt":135,"jockey":"何澤堯","claim":0,"draw":7,"trainer":"伍鵬志","rtg":40,"rtgDelta":0,"horseWt":1137,"horseWtDelta":6,"bestTime":"","age":5,"stakes":590625,"ace":true,"days":35,"gear":"H/TT"},
+        {"no":5,"name":"翠湖烈風","brand":"J288","form":"8/2/8/8/2/2","wt":133,"jockey":"奧爾民","claim":0,"draw":14,"trainer":"賀賢","rtg":38,"rtgDelta":0,"horseWt":1074,"horseWtDelta":-4,"bestTime":"1.39.12","age":6,"stakes":367500,"ace":false,"days":11,"gear":"V"},
+        {"no":6,"name":"籐王駒","brand":"K143","form":"8/12/1/2/6/11","wt":133,"jockey":"潘明輝","claim":0,"draw":12,"trainer":"文家良","rtg":38,"rtgDelta":0,"horseWt":1106,"horseWtDelta":4,"bestTime":"","age":5,"stakes":490000,"ace":false,"days":22,"gear":"V/TT"},
+        {"no":7,"name":"神駒馬靈","brand":"J162","form":"4/5/5/3/3/2","wt":128,"jockey":"梁家俊","claim":0,"draw":9,"trainer":"甘敏斯","rtg":33,"rtgDelta":-2,"horseWt":1139,"horseWtDelta":6,"bestTime":"1.40.52","age":6,"stakes":113750,"ace":false,"days":63,"gear":"B-/PC2"},
+        {"no":8,"name":"堅多福","brand":"K306","form":"7/7/11/6/10/11","wt":127,"jockey":"麥文堅","claim":0,"draw":10,"trainer":"方嘉柏","rtg":32,"rtgDelta":-2,"horseWt":1234,"horseWtDelta":-1,"bestTime":"","age":5,"stakes":17500,"ace":false,"days":11,"gear":"B1/TT"},
+        {"no":9,"name":"觀萬物","brand":"K101","form":"5/10/6/6/7/7","wt":127,"jockey":"艾道拿","claim":0,"draw":2,"trainer":"巫偉傑","rtg":32,"rtgDelta":-2,"horseWt":1208,"horseWtDelta":1,"bestTime":"1.41.02","age":6,"stakes":71525,"ace":false,"days":7,"gear":"XB/TT"},
+        {"no":10,"name":"巴閉佬","brand":"K323","form":"12/2/6/3/11/7","wt":121,"jockey":"艾兆禮","claim":0,"draw":4,"trainer":"呂健威","rtg":26,"rtgDelta":0,"horseWt":1183,"horseWtDelta":7,"bestTime":"1.38.82","age":5,"stakes":301875,"ace":true,"days":22,"gear":"V/XB"},
+        {"no":11,"name":"東方魅影","brand":"K028","form":"3/7/5/3/2/3","wt":119,"jockey":"潘頓","claim":0,"draw":3,"trainer":"大衛希斯","rtg":24,"rtgDelta":1,"horseWt":1062,"horseWtDelta":-8,"bestTime":"1.39.53","age":6,"stakes":516250,"ace":false,"days":7,"gear":"B/TT"},
+        {"no":12,"name":"知恩圖報","brand":"K166","form":"3/3/5/10/5/14","wt":118,"jockey":"金誠剛","claim":0,"draw":13,"trainer":"鄭俊偉","rtg":23,"rtgDelta":-1,"horseWt":1198,"horseWtDelta":1,"bestTime":"1.39.25","age":4,"stakes":231875,"ace":false,"days":22,"gear":"TT"},
+        {"no":13,"name":"怪獸叉燒","brand":"K415","form":"6/4/10/12/7/9","wt":118,"jockey":"蔡明紹","claim":0,"draw":6,"trainer":"丁冠豪","rtg":23,"rtgDelta":-2,"horseWt":1184,"horseWtDelta":6,"bestTime":"1.39.36","age":5,"stakes":70000,"ace":false,"days":22,"gear":"TT"},
+        {"no":14,"name":"上市魅力","brand":"H196","form":"5/4/7/12/3/5","wt":115,"jockey":"杜苑欣","claim":0,"draw":5,"trainer":"蘇偉賢","rtg":20,"rtgDelta":-2,"horseWt":1140,"horseWtDelta":5,"bestTime":"1.38.95","age":7,"stakes":83125,"ace":false,"days":22,"gear":"B/TT"}
+      ]
+    },
+    {
+      "raceNo": 3, "name": "加拿分讓賽", "time": "13:45", "surface": "草地", "course": "C+3 賽道", "distance": 1200, "classNum": 4, "className": "第四班", "ratingRange": "60-40", "prize": 1170000, "drawKey": "TURF_C3_1200", "stdTime": 69.25,
+      "runners": [
+        {"no":1,"name":"八玲瓏","brand":"L443","form":"1/8/9/3","wt":134,"jockey":"艾兆禮","claim":0,"draw":8,"trainer":"蔡約翰","rtg":57,"rtgDelta":6,"horseWt":1111,"horseWtDelta":-1,"bestTime":"1.08.72","age":4,"stakes":789750,"ace":false,"days":28,"gear":"E"},
+        {"no":2,"name":"晨曦鳳凰","brand":"L452","form":"9/2","wt":130,"jockey":"何澤堯","claim":0,"draw":6,"trainer":"伍鵬志","rtg":53,"rtgDelta":0,"horseWt":1138,"horseWtDelta":1,"bestTime":"1.10.15","age":4,"stakes":245700,"ace":false,"days":22,"gear":""},
+        {"no":3,"name":"時尚風靡","brand":"M019","form":"-","wt":129,"jockey":"周俊樂","claim":2,"draw":5,"trainer":"羅富全","rtg":52,"rtgDelta":null,"horseWt":1083,"horseWtDelta":null,"bestTime":"","age":3,"stakes":0,"ace":false,"days":null,"gear":""},
+        {"no":4,"name":"奮鬥車王","brand":"L535","form":"11","wt":129,"jockey":"黎應揚","claim":0,"draw":2,"trainer":"黎昭昇","rtg":52,"rtgDelta":0,"horseWt":1039,"horseWtDelta":-11,"bestTime":"1.12.10","age":4,"stakes":0,"ace":false,"days":14,"gear":""},
+        {"no":5,"name":"熊啤啤","brand":"L451","form":"-","wt":129,"jockey":"奧爾民","claim":0,"draw":9,"trainer":"蘇偉賢","rtg":52,"rtgDelta":null,"horseWt":1110,"horseWtDelta":null,"bestTime":"","age":4,"stakes":0,"ace":false,"days":null,"gear":"TT1"},
+        {"no":6,"name":"王者無雙","brand":"L456","form":"9","wt":129,"jockey":"麥文堅","claim":0,"draw":11,"trainer":"文家良","rtg":52,"rtgDelta":0,"horseWt":1199,"horseWtDelta":-8,"bestTime":"","age":4,"stakes":0,"ace":false,"days":32,"gear":"B1"},
+        {"no":7,"name":"極歡欣","brand":"L345","form":"8/4","wt":128,"jockey":"霍宏聲","claim":0,"draw":3,"trainer":"廖康銘","rtg":51,"rtgDelta":null,"horseWt":1115,"horseWtDelta":7,"bestTime":"1.10.65","age":3,"stakes":0,"ace":false,"days":189,"gear":"B"},
+        {"no":8,"name":"烈進駒","brand":"L278","form":"10/3/2/11/7","wt":127,"jockey":"紀仁安","claim":0,"draw":12,"trainer":"呂健威","rtg":50,"rtgDelta":-2,"horseWt":1114,"horseWtDelta":1,"bestTime":"1.08.76","age":4,"stakes":134550,"ace":false,"days":66,"gear":""},
+        {"no":9,"name":"乾坤圈","brand":"L385","form":"11/11/12","wt":124,"jockey":"巫顯東","claim":2,"draw":1,"trainer":"鄭俊偉","rtg":47,"rtgDelta":-2,"horseWt":1100,"horseWtDelta":3,"bestTime":"","age":4,"stakes":0,"ace":false,"days":18,"gear":"H/XB/TT"},
+        {"no":10,"name":"傳承精神","brand":"L156","form":"5/8/11/8","wt":123,"jockey":"艾道拿","claim":0,"draw":4,"trainer":"姚本輝","rtg":46,"rtgDelta":-2,"horseWt":1143,"horseWtDelta":13,"bestTime":"1.09.94","age":4,"stakes":40950,"ace":false,"days":28,"gear":"XB/B1/TT-"},
+        {"no":11,"name":"升升雙息","brand":"L291","form":"5/4/5/5/6/10","wt":121,"jockey":"潘明輝","claim":0,"draw":7,"trainer":"沈集成","rtg":44,"rtgDelta":-2,"horseWt":1048,"horseWtDelta":10,"bestTime":"1.09.07","age":4,"stakes":216450,"ace":true,"days":22,"gear":"TT"},
+        {"no":12,"name":"利不可擋","brand":"J458","form":"9/8/8/5/5/9","wt":120,"jockey":"希威森","claim":0,"draw":10,"trainer":"韋達","rtg":43,"rtgDelta":-2,"horseWt":1189,"horseWtDelta":-10,"bestTime":"1.09.14","age":5,"stakes":0,"ace":false,"days":11,"gear":"SR-/BK/B2/TT"}
+      ]
+    },
+    {
+      "raceNo": 4, "name": "漢口讓賽", "time": "14:15", "surface": "全天候跑道", "course": "泥地", "distance": 1200, "classNum": 4, "className": "第四班", "ratingRange": "60-40", "prize": 1170000, "drawKey": "AWT_1200", "stdTime": 69.05,
+      "runners": [
+        {"no":1,"name":"穿甲戰鷹","brand":"J039","form":"3/1/2/8/4/13","wt":135,"jockey":"梁家俊","claim":0,"draw":4,"trainer":"廖康銘","rtg":60,"rtgDelta":0,"horseWt":1163,"horseWtDelta":21,"bestTime":"1.07.85","age":7,"stakes":1035450,"ace":false,"days":39,"gear":"CP/TT"},
+        {"no":2,"name":"伶俐驫駒","brand":"H108","form":"6/4/2/4/2/3","wt":133,"jockey":"田泰安","claim":0,"draw":3,"trainer":"桂福特","rtg":58,"rtgDelta":-2,"horseWt":1132,"horseWtDelta":-6,"bestTime":"1.08.35","age":7,"stakes":498000,"ace":false,"days":25,"gear":""},
+        {"no":3,"name":"高度評價","brand":"L316","form":"14/8/11/11/12","wt":130,"jockey":"黎應揚","claim":0,"draw":11,"trainer":"巫偉傑","rtg":55,"rtgDelta":-2,"horseWt":1074,"horseWtDelta":12,"bestTime":"1.11.75","age":5,"stakes":0,"ace":false,"days":48,"gear":"CP/TT"},
+        {"no":4,"name":"飛來閃耀","brand":"K175","form":"3/10/11/3/8/10","wt":130,"jockey":"潘頓","claim":0,"draw":5,"trainer":"賀賢","rtg":55,"rtgDelta":0,"horseWt":1144,"horseWtDelta":9,"bestTime":"1.08.40","age":6,"stakes":134550,"ace":true,"days":28,"gear":""},
+        {"no":5,"name":"威武凱旋","brand":"M045","form":"9","wt":127,"jockey":"巴度","claim":0,"draw":7,"trainer":"甘敏斯","rtg":52,"rtgDelta":0,"horseWt":1149,"horseWtDelta":-7,"bestTime":"","age":3,"stakes":0,"ace":true,"days":18,"gear":""},
+        {"no":6,"name":"星系之錶","brand":"L509","form":"5/2","wt":127,"jockey":"麥文堅","claim":0,"draw":12,"trainer":"文家良","rtg":52,"rtgDelta":0,"horseWt":1234,"horseWtDelta":-2,"bestTime":"","age":3,"stakes":286650,"ace":true,"days":22,"gear":""},
+        {"no":7,"name":"贏得自然","brand":"J365","form":"14/9/10/9/10/9","wt":126,"jockey":"袁幸堯","claim":7,"draw":2,"trainer":"葉楚航","rtg":51,"rtgDelta":-2,"horseWt":1163,"horseWtDelta":8,"bestTime":"1.08.91","age":6,"stakes":0,"ace":true,"days":22,"gear":"B-/V2"},
+        {"no":8,"name":"浩然","brand":"L392","form":"10/2/2/11/9","wt":126,"jockey":"楊明綸","claim":0,"draw":10,"trainer":"丁冠豪","rtg":51,"rtgDelta":0,"horseWt":1071,"horseWtDelta":9,"bestTime":"","age":4,"stakes":435825,"ace":true,"days":22,"gear":"SR/TT"},
+        {"no":9,"name":"顯勝高昇","brand":"K409","form":"8/11/2/6/5/5","wt":126,"jockey":"杜苑欣","claim":0,"draw":9,"trainer":"羅富全","rtg":51,"rtgDelta":-2,"horseWt":1197,"horseWtDelta":13,"bestTime":"1.08.56","age":5,"stakes":0,"ace":false,"days":39,"gear":"CP/XB/TT"},
+        {"no":10,"name":"加州勇勝","brand":"K364","form":"6/4/3/10/12/5","wt":122,"jockey":"艾兆禮","claim":0,"draw":8,"trainer":"告東尼","rtg":47,"rtgDelta":-2,"horseWt":1084,"horseWtDelta":17,"bestTime":"1.08.73","age":5,"stakes":228150,"ace":false,"days":25,"gear":"V/TT"},
+        {"no":11,"name":"嘉應光彩","brand":"K134","form":"4/11/2/5/2/9","wt":120,"jockey":"潘明輝","claim":0,"draw":6,"trainer":"大衛希斯","rtg":45,"rtgDelta":-2,"horseWt":1169,"horseWtDelta":-3,"bestTime":"1.08.53","age":5,"stakes":315900,"ace":true,"days":28,"gear":"CP"},
+        {"no":12,"name":"疾風財子","brand":"L091","form":"6/11/12/9","wt":119,"jockey":"黃智弘","claim":3,"draw":1,"trainer":"方嘉柏","rtg":44,"rtgDelta":-2,"horseWt":1193,"horseWtDelta":-1,"bestTime":"1.09.85","age":4,"stakes":23400,"ace":false,"days":22,"gear":"B1/TT"}
+      ]
+    },
+    {
+      "raceNo": 5, "name": "堪富利士讓賽 (第一組)", "time": "15:05", "surface": "草地", "course": "C+3 賽道", "distance": 1400, "classNum": 4, "className": "第四班", "ratingRange": "60-40", "prize": 1170000, "drawKey": "TURF_C3_1400", "stdTime": 81.85,
+      "runners": [
+        {"no":1,"name":"美麗大獎","brand":"L326","form":"1/2/6","wt":135,"jockey":"艾兆禮","claim":0,"draw":13,"trainer":"蔡約翰","rtg":60,"rtgDelta":7,"horseWt":1153,"horseWtDelta":15,"bestTime":"1.21.52","age":4,"stakes":655200,"ace":false,"days":28,"gear":""},
+        {"no":2,"name":"我做到","brand":"H381","form":"12/12/10/10/10/11","wt":134,"jockey":"袁幸堯","claim":7,"draw":9,"trainer":"伍鵬志","rtg":59,"rtgDelta":-2,"horseWt":1111,"horseWtDelta":-4,"bestTime":"1.22.01","age":7,"stakes":0,"ace":false,"days":46,"gear":"H/PC1/TT"},
+        {"no":3,"name":"友贏威馳","brand":"L172","form":"14/9/7/9/5/4","wt":131,"jockey":"梁家俊","claim":0,"draw":12,"trainer":"甘敏斯","rtg":56,"rtgDelta":-4,"horseWt":1085,"horseWtDelta":10,"bestTime":"1.22.59","age":5,"stakes":0,"ace":false,"days":147,"gear":"H-/P-/TT"},
+        {"no":4,"name":"順天從人","brand":"L288","form":"-","wt":127,"jockey":"蔡明紹","claim":0,"draw":7,"trainer":"黎昭昇","rtg":52,"rtgDelta":null,"horseWt":1092,"horseWtDelta":null,"bestTime":"","age":4,"stakes":0,"ace":false,"days":null,"gear":""},
+        {"no":5,"name":"旺旺當道","brand":"L489","form":"8","wt":127,"jockey":"潘頓","claim":0,"draw":10,"trainer":"廖康銘","rtg":52,"rtgDelta":0,"horseWt":1078,"horseWtDelta":5,"bestTime":"","age":4,"stakes":0,"ace":true,"days":22,"gear":"BR1"},
+        {"no":6,"name":"奪寶奇兵","brand":"M020","form":"10","wt":127,"jockey":"黃智弘","claim":3,"draw":8,"trainer":"方嘉柏","rtg":52,"rtgDelta":0,"horseWt":1188,"horseWtDelta":34,"bestTime":"","age":4,"stakes":0,"ace":false,"days":39,"gear":""},
+        {"no":7,"name":"新力好","brand":"J118","form":"5/11/10/9/5/3","wt":126,"jockey":"田泰安","claim":0,"draw":3,"trainer":"蘇偉賢","rtg":51,"rtgDelta":-2,"horseWt":1192,"horseWtDelta":2,"bestTime":"1.21.43","age":6,"stakes":40950,"ace":true,"days":28,"gear":"CP1/TT"},
+        {"no":8,"name":"文明福星","brand":"J315","form":"4/8/10/11/2/1","wt":123,"jockey":"班德禮","claim":0,"draw":11,"trainer":"丁冠豪","rtg":48,"rtgDelta":-2,"horseWt":1142,"horseWtDelta":15,"bestTime":"1.21.59","age":6,"stakes":70200,"ace":true,"days":28,"gear":"BO/H"},
+        {"no":9,"name":"好運年","brand":"K443","form":"2/9/6/2/4/3","wt":121,"jockey":"周俊樂","claim":2,"draw":14,"trainer":"葉楚航","rtg":46,"rtgDelta":0,"horseWt":1084,"horseWtDelta":3,"bestTime":"1.22.18","age":5,"stakes":514800,"ace":false,"days":28,"gear":""},
+        {"no":10,"name":"你知我寶","brand":"L132","form":"2/3/6/8/3/5","wt":121,"jockey":"杜苑欣","claim":0,"draw":2,"trainer":"姚本輝","rtg":46,"rtgDelta":0,"horseWt":1141,"horseWtDelta":17,"bestTime":"1.21.82","age":4,"stakes":403650,"ace":true,"days":28,"gear":"TT"},
+        {"no":11,"name":"綠茵明珠","brand":"K460","form":"7/13/4/10/10","wt":120,"jockey":"何澤堯","claim":0,"draw":5,"trainer":"呂健威","rtg":45,"rtgDelta":-2,"horseWt":1170,"horseWtDelta":-1,"bestTime":"","age":4,"stakes":0,"ace":false,"days":48,"gear":"XB"},
+        {"no":12,"name":"士登","brand":"K358","form":"10/8/7/8/5/9","wt":120,"jockey":"巴度","claim":0,"draw":4,"trainer":"巫偉傑","rtg":45,"rtgDelta":-2,"horseWt":1175,"horseWtDelta":3,"bestTime":"1.22.12","age":6,"stakes":0,"ace":false,"days":25,"gear":"TT"},
+        {"no":13,"name":"辣得爽利","brand":"L086","form":"7/8/13/12","wt":120,"jockey":"希威森","claim":0,"draw":6,"trainer":"游達榮","rtg":45,"rtgDelta":-2,"horseWt":1187,"horseWtDelta":8,"bestTime":"1.24.09","age":4,"stakes":0,"ace":true,"days":18,"gear":"BK/CP"},
+        {"no":14,"name":"唯美主義","brand":"H289","form":"7/4/7/6/9/8","wt":116,"jockey":"黃寶妮","claim":7,"draw":1,"trainer":"賀賢","rtg":41,"rtgDelta":-2,"horseWt":1073,"horseWtDelta":6,"bestTime":"1.23.02","age":7,"stakes":70200,"ace":false,"days":25,"gear":"V1"}
+      ]
+    },
+    {
+      "raceNo": 6, "name": "半島金禧挑戰盃（讓賽）", "time": "15:35", "surface": "草地", "course": "C+3 賽道", "distance": 1000, "classNum": 3, "className": "第三班", "ratingRange": "85-60", "prize": 1860000, "drawKey": "TURF_C3_1000", "stdTime": 56.35,
+      "runners": [
+        {"no":1,"name":"展高昇","brand":"M141","form":"-","wt":135,"jockey":"潘頓","claim":0,"draw":14,"trainer":"大衛希斯","rtg":82,"rtgDelta":null,"horseWt":1080,"horseWtDelta":null,"bestTime":"","age":4,"stakes":0,"ace":true,"days":null,"gear":"V-"},
+        {"no":2,"name":"威利金箭","brand":"L035","form":"8/2/4/3/3/12","wt":134,"jockey":"麥文堅","claim":0,"draw":12,"trainer":"方嘉柏","rtg":81,"rtgDelta":0,"horseWt":1172,"horseWtDelta":-5,"bestTime":"","age":5,"stakes":390600,"ace":true,"days":66,"gear":""},
+        {"no":3,"name":"俏眼光","brand":"L003","form":"7/4/5/12/1/1","wt":134,"jockey":"艾兆禮","claim":0,"draw":4,"trainer":"蔡約翰","rtg":81,"rtgDelta":-1,"horseWt":1123,"horseWtDelta":1,"bestTime":"0.55.71","age":5,"stakes":269800,"ace":true,"days":22,"gear":"H-"},
+        {"no":4,"name":"好評如潮","brand":"L223","form":"7/3/6/6/8/7","wt":130,"jockey":"梁家俊","claim":0,"draw":6,"trainer":"鄭俊偉","rtg":77,"rtgDelta":-2,"horseWt":1151,"horseWtDelta":13,"bestTime":"0.55.47","age":5,"stakes":383400,"ace":true,"days":35,"gear":"B-/TT"},
+        {"no":5,"name":"手機錶勁","brand":"L099","form":"10/9/7/3/1/1","wt":126,"jockey":"黎應揚","claim":0,"draw":5,"trainer":"蘇偉賢","rtg":73,"rtgDelta":-1,"horseWt":1132,"horseWtDelta":22,"bestTime":"0.56.73","age":4,"stakes":0,"ace":false,"days":63,"gear":"B-/XB-"},
+        {"no":6,"name":"火尖槍","brand":"L531","form":"-","wt":126,"jockey":"奧爾民","claim":0,"draw":9,"trainer":"賀賢","rtg":73,"rtgDelta":null,"horseWt":1096,"horseWtDelta":null,"bestTime":"","age":4,"stakes":0,"ace":false,"days":null,"gear":"XB-/TT-"},
+        {"no":7,"name":"會長之寶","brand":"J295","form":"5/6/10/3/9/1","wt":125,"jockey":"紀仁安","claim":0,"draw":11,"trainer":"韋達","rtg":72,"rtgDelta":-2,"horseWt":1070,"horseWtDelta":1,"bestTime":"0.55.43","age":5,"stakes":102300,"ace":true,"days":22,"gear":"CP"},
+        {"no":8,"name":"睿明途嘉","brand":"L407","form":"12/12","wt":122,"jockey":"霍宏聲","claim":0,"draw":8,"trainer":"巫偉傑","rtg":69,"rtgDelta":-2,"horseWt":1082,"horseWtDelta":-14,"bestTime":"","age":4,"stakes":0,"ace":true,"days":42,"gear":"B2/TT"},
+        {"no":9,"name":"官金騏","brand":"K485","form":"11/1/7/5/4/8","wt":119,"jockey":"田泰安","claim":0,"draw":3,"trainer":"廖康銘","rtg":66,"rtgDelta":0,"horseWt":1142,"horseWtDelta":13,"bestTime":"0.56.81","age":5,"stakes":655200,"ace":false,"days":53,"gear":"XB1"},
+        {"no":10,"name":"青驄踏浪","brand":"M140","form":"-","wt":119,"jockey":"巴度","claim":0,"draw":7,"trainer":"甘敏斯","rtg":66,"rtgDelta":null,"horseWt":1026,"horseWtDelta":null,"bestTime":"","age":4,"stakes":0,"ace":false,"days":null,"gear":""},
+        {"no":11,"name":"綫路遠征","brand":"L549","form":"-","wt":118,"jockey":"潘明輝","claim":0,"draw":10,"trainer":"羅富全","rtg":65,"rtgDelta":null,"horseWt":1145,"horseWtDelta":null,"bestTime":"","age":4,"stakes":0,"ace":true,"days":null,"gear":""},
+        {"no":12,"name":"威力心得","brand":"L476","form":"-","wt":118,"jockey":"班德禮","claim":0,"draw":1,"trainer":"桂福特","rtg":65,"rtgDelta":null,"horseWt":1168,"horseWtDelta":null,"bestTime":"","age":4,"stakes":0,"ace":false,"days":null,"gear":"TT1"},
+        {"no":13,"name":"赤海","brand":"L195","form":"12/10/10/11/3/3","wt":118,"jockey":"杜苑欣","claim":0,"draw":13,"trainer":"黎昭昇","rtg":65,"rtgDelta":-2,"horseWt":1108,"horseWtDelta":-2,"bestTime":"","age":5,"stakes":0,"ace":true,"days":39,"gear":"B/TT"},
+        {"no":14,"name":"正極","brand":"K367","form":"6/12/7/1/11/11","wt":115,"jockey":"巫顯東","claim":2,"draw":2,"trainer":"沈集成","rtg":62,"rtgDelta":-1,"horseWt":1180,"horseWtDelta":19,"bestTime":"","age":5,"stakes":37200,"ace":false,"days":42,"gear":"B/TT"}
+      ]
+    },
+    {
+      "raceNo": 7, "name": "中間讓賽", "time": "16:05", "surface": "全天候跑道", "course": "泥地", "distance": 1650, "classNum": 4, "className": "第四班", "ratingRange": "60-40", "prize": 1170000, "drawKey": "AWT_1650", "stdTime": 98.95,
+      "runners": [
+        {"no":1,"name":"綠色鐵蹄","brand":"L147","form":"11/9/11/10/14","wt":135,"jockey":"奧爾民","claim":0,"draw":7,"trainer":"賀賢","rtg":60,"rtgDelta":-2,"horseWt":1115,"horseWtDelta":-2,"bestTime":"","age":4,"stakes":0,"ace":false,"days":39,"gear":"XB"},
+        {"no":2,"name":"量子力奇","brand":"L268","form":"6/6/8/6/9","wt":134,"jockey":"潘頓","claim":0,"draw":2,"trainer":"廖康銘","rtg":59,"rtgDelta":0,"horseWt":1293,"horseWtDelta":27,"bestTime":"1.39.42","age":4,"stakes":82000,"ace":false,"days":63,"gear":"CP1"},
+        {"no":3,"name":"本領非凡","brand":"J137","form":"4/3/6/2/2/9","wt":133,"jockey":"周俊樂","claim":2,"draw":12,"trainer":"羅富全","rtg":58,"rtgDelta":-1,"horseWt":1069,"horseWtDelta":16,"bestTime":"1.40.32","age":7,"stakes":204750,"ace":false,"days":46,"gear":"TT"},
+        {"no":4,"name":"精明選擇","brand":"J146","form":"1/4/1/2/9/2","wt":133,"jockey":"袁幸堯","claim":7,"draw":3,"trainer":"伍鵬志","rtg":58,"rtgDelta":6,"horseWt":1197,"horseWtDelta":20,"bestTime":"1.39.02","age":6,"stakes":655200,"ace":false,"days":39,"gear":"CP/TT"},
+        {"no":5,"name":"狀元聲價","brand":"L546","form":"9/12/7/6","wt":133,"jockey":"金誠剛","claim":0,"draw":10,"trainer":"甘敏斯","rtg":58,"rtgDelta":-2,"horseWt":1187,"horseWtDelta":-17,"bestTime":"","age":4,"stakes":37200,"ace":false,"days":14,"gear":"TT"},
+        {"no":6,"name":"不同世界","brand":"K005","form":"10/6/6/10/9/10","wt":129,"jockey":"何澤堯","claim":0,"draw":5,"trainer":"葉楚航","rtg":54,"rtgDelta":-2,"horseWt":1081,"horseWtDelta":0,"bestTime":"1.38.02","age":6,"stakes":46800,"ace":false,"days":39,"gear":"CP"},
+        {"no":7,"name":"超加加","brand":"J486","form":"7/11/3/3/2/13","wt":125,"jockey":"麥文堅","claim":0,"draw":6,"trainer":"姚本輝","rtg":50,"rtgDelta":-2,"horseWt":1114,"horseWtDelta":5,"bestTime":"1.38.05","age":6,"stakes":0,"ace":false,"days":39,"gear":"V/TT"},
+        {"no":8,"name":"宇宙威龍","brand":"L510","form":"7/11","wt":125,"jockey":"巫顯東","claim":2,"draw":9,"trainer":"徐雨石","rtg":50,"rtgDelta":-2,"horseWt":1126,"horseWtDelta":-9,"bestTime":"","age":4,"stakes":0,"ace":false,"days":22,"gear":"CP/TT1"},
+        {"no":9,"name":"喜駿昇星","brand":"L294","form":"2/5/4/7/5","wt":124,"jockey":"希威森","claim":0,"draw":14,"trainer":"桂福特","rtg":49,"rtgDelta":2,"horseWt":1269,"horseWtDelta":17,"bestTime":"1.38.47","age":4,"stakes":356850,"ace":false,"days":39,"gear":""},
+        {"no":10,"name":"風繼續吹","brand":"E471","form":"9/14/8/11/1/11","wt":122,"jockey":"楊明綸","claim":0,"draw":4,"trainer":"鄭俊偉","rtg":47,"rtgDelta":-2,"horseWt":1179,"horseWtDelta":-2,"bestTime":"1.38.56","age":8,"stakes":0,"ace":false,"days":48,"gear":"B-/PC2"},
+        {"no":11,"name":"睿智多寶","brand":"L044","form":"8/7/8/8/9/8","wt":122,"jockey":"杜苑欣","claim":0,"draw":8,"trainer":"黎昭昇","rtg":47,"rtgDelta":-2,"horseWt":1256,"horseWtDelta":11,"bestTime":"","age":4,"stakes":0,"ace":false,"days":28,"gear":"CP1"},
+        {"no":12,"name":"加州星馳","brand":"J123","form":"12/11/7/7/10/12","wt":121,"jockey":"艾道拿","claim":0,"draw":1,"trainer":"告東尼","rtg":46,"rtgDelta":-2,"horseWt":1209,"horseWtDelta":2,"bestTime":"1.38.29","age":5,"stakes":0,"ace":false,"days":39,"gear":"B/TT"},
+        {"no":13,"name":"孤風潛影","brand":"L186","form":"3/5/7/10/11/12","wt":120,"jockey":"潘明輝","claim":0,"draw":11,"trainer":"大衛希斯","rtg":45,"rtgDelta":1,"horseWt":1041,"horseWtDelta":-5,"bestTime":"1.38.55","age":3,"stakes":175500,"ace":false,"days":39,"gear":"B/TT"},
+        {"no":14,"name":"家傳之寶","brand":"K490","form":"4/7/8/4/12/4","wt":117,"jockey":"奧璇璧","claim":0,"draw":13,"trainer":"韋達","rtg":42,"rtgDelta":0,"horseWt":1056,"horseWtDelta":14,"bestTime":"1.38.59","age":4,"stakes":70200,"ace":false,"days":39,"gear":"CP/TT"}
+      ]
+    },
+    {
+      "raceNo": 8, "name": "堪富利士讓賽 (第二組)", "time": "16:35", "surface": "草地", "course": "C+3 賽道", "distance": 1400, "classNum": 4, "className": "第四班", "ratingRange": "60-40", "prize": 1170000, "drawKey": "TURF_C3_1400", "stdTime": 81.85,
+      "runners": [
+        {"no":1,"name":"八仟好運","brand":"K582","form":"11/8/4/2/1/2","wt":135,"jockey":"艾兆禮","claim":0,"draw":13,"trainer":"蔡約翰","rtg":60,"rtgDelta":-1,"horseWt":1121,"horseWtDelta":1,"bestTime":"1.21.22","age":5,"stakes":357300,"ace":false,"days":35,"gear":"E-/H1/TT1"},
+        {"no":2,"name":"鵲橋飛昇","brand":"L244","form":"8/6/1","wt":132,"jockey":"奧爾民","claim":0,"draw":9,"trainer":"賀賢","rtg":57,"rtgDelta":0,"horseWt":1132,"horseWtDelta":9,"bestTime":"","age":3,"stakes":0,"ace":true,"days":22,"gear":""},
+        {"no":3,"name":"手機錶能","brand":"L293","form":"13/2/4/1/3/10","wt":130,"jockey":"麥文堅","claim":0,"draw":5,"trainer":"文家良","rtg":55,"rtgDelta":0,"horseWt":1264,"horseWtDelta":17,"bestTime":"1.21.17","age":4,"stakes":315900,"ace":false,"days":42,"gear":"B-/V1"},
+        {"no":4,"name":"貴族精英","brand":"L453","form":"-","wt":127,"jockey":"巴度","claim":0,"draw":7,"trainer":"羅富全","rtg":52,"rtgDelta":null,"horseWt":1229,"horseWtDelta":null,"bestTime":"","age":4,"stakes":0,"ace":false,"days":null,"gear":""},
+        {"no":5,"name":"洪才","brand":"K487","form":"3/1/6/4/9/6","wt":127,"jockey":"班德禮","claim":0,"draw":4,"trainer":"蘇偉賢","rtg":52,"rtgDelta":0,"horseWt":1078,"horseWtDelta":24,"bestTime":"1.21.04","age":5,"stakes":0,"ace":false,"days":203,"gear":"CP/TT"},
+        {"no":6,"name":"機不可失","brand":"K417","form":"2/4/11/8/3/3","wt":126,"jockey":"何澤堯","claim":0,"draw":6,"trainer":"呂健威","rtg":51,"rtgDelta":1,"horseWt":1189,"horseWtDelta":11,"bestTime":"","age":5,"stakes":315900,"ace":true,"days":18,"gear":"CP/TT"},
+        {"no":7,"name":"皇龍天將","brand":"L198","form":"6/4/4","wt":125,"jockey":"紀仁安","claim":0,"draw":3,"trainer":"姚本輝","rtg":50,"rtgDelta":-2,"horseWt":1087,"horseWtDelta":-4,"bestTime":"","age":4,"stakes":93600,"ace":true,"days":35,"gear":"H1/XB1/TT-"},
+        {"no":8,"name":"閃光燈","brand":"J500","form":"9/5/7/12/11/9","wt":125,"jockey":"梁家俊","claim":0,"draw":10,"trainer":"甘敏斯","rtg":50,"rtgDelta":-2,"horseWt":1078,"horseWtDelta":-2,"bestTime":"1.21.69","age":6,"stakes":40950,"ace":true,"days":11,"gear":"TT"},
+        {"no":9,"name":"自力更生","brand":"G209","form":"9/5/9/8/8/5","wt":123,"jockey":"希威森","claim":0,"draw":8,"trainer":"鄭俊偉","rtg":48,"rtgDelta":-2,"horseWt":1022,"horseWtDelta":-2,"bestTime":"1.21.61","age":9,"stakes":40950,"ace":false,"days":39,"gear":"B/TT"},
+        {"no":10,"name":"潮流勇駒","brand":"L209","form":"2/7/6/2/8/7","wt":123,"jockey":"艾道拿","claim":0,"draw":11,"trainer":"黎昭昇","rtg":48,"rtgDelta":2,"horseWt":1159,"horseWtDelta":2,"bestTime":"1.21.97","age":4,"stakes":269100,"ace":false,"days":14,"gear":"B/XB"},
+        {"no":11,"name":"心中之星","brand":"L271","form":"10/5/5","wt":122,"jockey":"袁幸堯","claim":7,"draw":14,"trainer":"伍鵬志","rtg":47,"rtgDelta":-2,"horseWt":969,"horseWtDelta":1,"bestTime":"","age":4,"stakes":40950,"ace":true,"days":18,"gear":"P/TT"},
+        {"no":12,"name":"將傲","brand":"L277","form":"4/6/4/4/4/3","wt":120,"jockey":"杜苑欣","claim":0,"draw":1,"trainer":"韋達","rtg":45,"rtgDelta":-2,"horseWt":1093,"horseWtDelta":5,"bestTime":"1.21.42","age":4,"stakes":163800,"ace":false,"days":25,"gear":"XB"},
+        {"no":13,"name":"幸福約定","brand":"L266","form":"4/2/10/5/11/4","wt":117,"jockey":"田泰安","claim":0,"draw":12,"trainer":"大衛希斯","rtg":42,"rtgDelta":0,"horseWt":1085,"horseWtDelta":-7,"bestTime":"1.22.01","age":4,"stakes":315900,"ace":false,"days":25,"gear":"B1/TT"},
+        {"no":14,"name":"高明豐勝","brand":"L128","form":"4/12/7/9/13/12","wt":116,"jockey":"奧璇璧","claim":0,"draw":2,"trainer":"葉楚航","rtg":41,"rtgDelta":-1,"horseWt":1302,"horseWtDelta":17,"bestTime":"1.26.59","age":5,"stakes":70200,"ace":false,"days":28,"gear":"TT"}
+      ]
+    },
+    {
+      "raceNo": 9, "name": "麼地讓賽", "time": "17:10", "surface": "全天候跑道", "course": "泥地", "distance": 1200, "classNum": 2, "className": "第二班", "ratingRange": "100-80", "prize": 2840000, "drawKey": "AWT_1200", "stdTime": 68.45,
+      "runners": [
+        {"no":1,"name":"維港智能","brand":"G404","form":"3/1/6/4/1/8","wt":135,"jockey":"袁幸堯","claim":7,"draw":3,"trainer":"伍鵬志","rtg":97,"rtgDelta":0,"horseWt":1104,"horseWtDelta":8,"bestTime":"","age":8,"stakes":1917000,"ace":false,"days":35,"gear":"TT"},
+        {"no":2,"name":"興馳千里","brand":"K533","form":"5/1/2/2/3/6","wt":132,"jockey":"田泰安","claim":0,"draw":10,"trainer":"呂健威","rtg":94,"rtgDelta":0,"horseWt":1072,"horseWtDelta":17,"bestTime":"1.08.08","age":5,"stakes":2882600,"ace":false,"days":22,"gear":""},
+        {"no":3,"name":"精英雄心","brand":"J136","form":"9/2/1/9/2/4","wt":130,"jockey":"奧璇璧","claim":0,"draw":11,"trainer":"廖康銘","rtg":92,"rtgDelta":0,"horseWt":1240,"horseWtDelta":16,"bestTime":"1.08.52","age":6,"stakes":655200,"ace":false,"days":53,"gear":"B/XB"},
+        {"no":4,"name":"綠族無限","brand":"H338","form":"13/10/4/8/11/1","wt":127,"jockey":"奧爾民","claim":0,"draw":1,"trainer":"桂福特","rtg":89,"rtgDelta":-2,"horseWt":1120,"horseWtDelta":3,"bestTime":"","age":8,"stakes":0,"ace":false,"days":28,"gear":""},
+        {"no":5,"name":"致力之城","brand":"L210","form":"1/2/1/1/2/2","wt":124,"jockey":"艾道拿","claim":0,"draw":8,"trainer":"大衛希斯","rtg":86,"rtgDelta":10,"horseWt":1071,"horseWtDelta":19,"bestTime":"1.07.57","age":4,"stakes":2473800,"ace":false,"days":39,"gear":""},
+        {"no":6,"name":"友愛心得","brand":"J537","form":"7/2/7/4/7/11","wt":123,"jockey":"麥文堅","claim":0,"draw":5,"trainer":"大衛希斯","rtg":85,"rtgDelta":0,"horseWt":1195,"horseWtDelta":8,"bestTime":"1.08.58","age":6,"stakes":596400,"ace":false,"days":7,"gear":"B"},
+        {"no":7,"name":"樂勝天下","brand":"J540","form":"5/9/10/2/13/5","wt":122,"jockey":"杜苑欣","claim":0,"draw":7,"trainer":"姚本輝","rtg":84,"rtgDelta":0,"horseWt":1174,"horseWtDelta":-2,"bestTime":"1.07.87","age":6,"stakes":695800,"ace":false,"days":35,"gear":"XB/TT"},
+        {"no":8,"name":"八駿巨昇","brand":"H092","form":"5/6/9/1/11/9","wt":121,"jockey":"蔡明紹","claim":0,"draw":9,"trainer":"告東尼","rtg":83,"rtgDelta":-1,"horseWt":1178,"horseWtDelta":-1,"bestTime":"1.08.72","age":7,"stakes":156200,"ace":false,"days":7,"gear":"TT"},
+        {"no":9,"name":"競駿輝煌","brand":"J195","form":"6/8/9/8/5/3","wt":121,"jockey":"艾兆禮","claim":0,"draw":4,"trainer":"蔡約翰","rtg":83,"rtgDelta":-2,"horseWt":1139,"horseWtDelta":-7,"bestTime":"","age":6,"stakes":56800,"ace":false,"days":22,"gear":"B-/E/PC1"},
+        {"no":10,"name":"華麗再勝","brand":"J008","form":"9/5/5/8/10/11","wt":120,"jockey":"黃寶妮","claim":7,"draw":6,"trainer":"沈集成","rtg":82,"rtgDelta":-2,"horseWt":1200,"horseWtDelta":18,"bestTime":"1.08.06","age":6,"stakes":428400,"ace":true,"days":39,"gear":"P/TT"},
+        {"no":11,"name":"觀眾之力","brand":"K107","form":"10/1/2/2/1/5","wt":119,"jockey":"巴度","claim":0,"draw":2,"trainer":"方嘉柏","rtg":81,"rtgDelta":0,"horseWt":1112,"horseWtDelta":-25,"bestTime":"1.08.87","age":5,"stakes":1432200,"ace":false,"days":14,"gear":"TT"}
+      ]
+    },
+    {
+      "raceNo": 10, "name": "彌敦讓賽", "time": "17:45", "surface": "全天候跑道", "course": "泥地", "distance": 1650, "classNum": 3, "className": "第三班", "ratingRange": "80-60", "prize": 2050000, "drawKey": "AWT_1650", "stdTime": 98.45,
+      "runners": [
+        {"no":1,"name":"滿心星","brand":"K054","form":"11/5/3/5/4/6","wt":131,"jockey":"麥文堅","claim":0,"draw":6,"trainer":"方嘉柏","rtg":74,"rtgDelta":-2,"horseWt":1129,"horseWtDelta":7,"bestTime":"1.37.77","age":5,"stakes":430550,"ace":true,"days":22,"gear":"TT"},
+        {"no":2,"name":"專業大師","brand":"L506","form":"11","wt":129,"jockey":"艾道拿","claim":0,"draw":13,"trainer":"大衛希斯","rtg":72,"rtgDelta":0,"horseWt":1059,"horseWtDelta":9,"bestTime":"","age":4,"stakes":0,"ace":false,"days":28,"gear":"CP-/B2"},
+        {"no":3,"name":"安泰","brand":"H161","form":"13/8/10/2/9/3","wt":125,"jockey":"黎應揚","claim":0,"draw":14,"trainer":"蔡約翰","rtg":68,"rtgDelta":-2,"horseWt":1077,"horseWtDelta":-7,"bestTime":"1.37.92","age":6,"stakes":0,"ace":false,"days":22,"gear":"P/XB"},
+        {"no":4,"name":"三軍勇將","brand":"J360","form":"6/11/7/6/7/6","wt":125,"jockey":"黃智弘","claim":3,"draw":9,"trainer":"方嘉柏","rtg":68,"rtgDelta":-2,"horseWt":1095,"horseWtDelta":8,"bestTime":"","age":6,"stakes":78200,"ace":false,"days":18,"gear":"TT"},
+        {"no":5,"name":"勁勇皇駒","brand":"K157","form":"1/4/-/14/1/1","wt":124,"jockey":"艾兆禮","claim":0,"draw":8,"trainer":"呂健威","rtg":67,"rtgDelta":6,"horseWt":1118,"horseWtDelta":5,"bestTime":"1.39.39","age":4,"stakes":1271000,"ace":false,"days":22,"gear":"B/XB"},
+        {"no":6,"name":"開心福駒","brand":"L413","form":"3/12/14/7","wt":123,"jockey":"潘頓","claim":0,"draw":2,"trainer":"桂福特","rtg":66,"rtgDelta":0,"horseWt":1125,"horseWtDelta":3,"bestTime":"1.39.96","age":5,"stakes":235750,"ace":false,"days":22,"gear":"H"},
+        {"no":7,"name":"開心宇宙","brand":"J533","form":"8/1/3/13/2/10","wt":122,"jockey":"梁家俊","claim":0,"draw":1,"trainer":"丁冠豪","rtg":65,"rtgDelta":0,"horseWt":1221,"horseWtDelta":26,"bestTime":"1.38.45","age":7,"stakes":789750,"ace":false,"days":22,"gear":"P"},
+        {"no":8,"name":"正義波","brand":"K473","form":"6/2/2/5/7/5","wt":122,"jockey":"田泰安","claim":0,"draw":11,"trainer":"游達榮","rtg":65,"rtgDelta":0,"horseWt":1236,"horseWtDelta":-2,"bestTime":"1.37.54","age":5,"stakes":471500,"ace":false,"days":22,"gear":"CP-/XB"},
+        {"no":9,"name":"自動自覺","brand":"K080","form":"8/11/5/5/2/1","wt":122,"jockey":"杜苑欣","claim":0,"draw":12,"trainer":"羅富全","rtg":65,"rtgDelta":-2,"horseWt":1149,"horseWtDelta":5,"bestTime":"1.38.56","age":4,"stakes":65100,"ace":false,"days":28,"gear":"TT"},
+        {"no":10,"name":"晉登","brand":"M129","form":"-","wt":121,"jockey":"周俊樂","claim":2,"draw":4,"trainer":"沈集成","rtg":64,"rtgDelta":null,"horseWt":1021,"horseWtDelta":null,"bestTime":"","age":3,"stakes":0,"ace":false,"days":null,"gear":"XB-/CP1/TT-"},
+        {"no":11,"name":"暴風之子","brand":"K176","form":"5/11/13/11/1/4","wt":120,"jockey":"黃寶妮","claim":7,"draw":3,"trainer":"徐雨石","rtg":63,"rtgDelta":-2,"horseWt":1136,"horseWtDelta":12,"bestTime":"1.40.62","age":6,"stakes":71750,"ace":false,"days":22,"gear":"B"},
+        {"no":12,"name":"哪吒","brand":"K494","form":"9/7/2/9/5/7","wt":120,"jockey":"潘明輝","claim":0,"draw":5,"trainer":"賀賢","rtg":63,"rtgDelta":-2,"horseWt":1090,"horseWtDelta":-5,"bestTime":"1.37.91","age":5,"stakes":430500,"ace":false,"days":22,"gear":"V"},
+        {"no":13,"name":"一馬當先","brand":"L372","form":"13/7/6/12/12/7","wt":120,"jockey":"巫顯東","claim":2,"draw":10,"trainer":"大衛希斯","rtg":63,"rtgDelta":-2,"horseWt":1028,"horseWtDelta":-19,"bestTime":"","age":4,"stakes":37200,"ace":false,"days":14,"gear":""},
+        {"no":14,"name":"奮鬥心","brand":"J267","form":"2/10/1/5/9/11","wt":120,"jockey":"奧璇璧","claim":0,"draw":7,"trainer":"伍鵬志","rtg":63,"rtgDelta":2,"horseWt":1042,"horseWtDelta":-17,"bestTime":"1.38.14","age":6,"stakes":1085700,"ace":false,"days":22,"gear":"TT"}
+      ]
+    },
+    {
+      "raceNo": 11, "name": "梳士巴利讓賽", "time": "18:20", "surface": "草地", "course": "C+3 賽道", "distance": 1400, "classNum": 3, "className": "第三班", "ratingRange": "80-60", "prize": 1860000, "drawKey": "TURF_C3_1400", "stdTime": 81.55,
+      "runners": [
+        {"no":1,"name":"數一數二","brand":"M069","form":"-","wt":133,"jockey":"楊明綸","claim":0,"draw":9,"trainer":"徐雨石","rtg":77,"rtgDelta":null,"horseWt":1126,"horseWtDelta":null,"bestTime":"","age":4,"stakes":0,"ace":true,"days":null,"gear":""},
+        {"no":2,"name":"領創優勢","brand":"M039","form":"6","wt":130,"jockey":"何澤堯","claim":0,"draw":2,"trainer":"伍鵬志","rtg":74,"rtgDelta":0,"horseWt":1222,"horseWtDelta":-11,"bestTime":"","age":4,"stakes":37200,"ace":false,"days":14,"gear":""},
+        {"no":3,"name":"星月飛雲","brand":"K363","form":"8/1/8/10/12/3","wt":128,"jockey":"杜苑欣","claim":0,"draw":1,"trainer":"韋達","rtg":72,"rtgDelta":0,"horseWt":1166,"horseWtDelta":6,"bestTime":"1.21.70","age":5,"stakes":1041600,"ace":false,"days":28,"gear":"B"},
+        {"no":4,"name":"包裝明將","brand":"L013","form":"8/1/5/1/2/4","wt":128,"jockey":"黎應揚","claim":0,"draw":14,"trainer":"姚本輝","rtg":72,"rtgDelta":0,"horseWt":1130,"horseWtDelta":-5,"bestTime":"1.20.51","age":5,"stakes":1106700,"ace":false,"days":14,"gear":"B"},
+        {"no":5,"name":"同心同樂","brand":"K081","form":"4/2/6/11/4/4","wt":127,"jockey":"麥文堅","claim":0,"draw":8,"trainer":"游達榮","rtg":71,"rtgDelta":0,"horseWt":1159,"horseWtDelta":1,"bestTime":"1.21.37","age":5,"stakes":590700,"ace":false,"days":18,"gear":"CP-/V2/TT"},
+        {"no":6,"name":"日光明照","brand":"M109","form":"-","wt":127,"jockey":"周俊樂","claim":2,"draw":3,"trainer":"甘敏斯","rtg":71,"rtgDelta":null,"horseWt":999,"horseWtDelta":null,"bestTime":"","age":4,"stakes":0,"ace":false,"days":null,"gear":""},
+        {"no":7,"name":"大眾福星","brand":"K172","form":"4/13/8/2/7/5","wt":126,"jockey":"艾道拿","claim":0,"draw":12,"trainer":"羅富全","rtg":70,"rtgDelta":0,"horseWt":1101,"horseWtDelta":24,"bestTime":"1.21.04","age":6,"stakes":111600,"ace":true,"days":56,"gear":""},
+        {"no":8,"name":"潮州精神","brand":"H175","form":"5/3/3/8/6/12","wt":125,"jockey":"巴度","claim":0,"draw":5,"trainer":"文家良","rtg":69,"rtgDelta":-1,"horseWt":1206,"horseWtDelta":-6,"bestTime":"1.20.48","age":7,"stakes":492900,"ace":true,"days":28,"gear":"B/TT"},
+        {"no":9,"name":"傑出雷霆","brand":"L121","form":"3/6/8/3/3/11","wt":123,"jockey":"田泰安","claim":0,"draw":6,"trainer":"呂健威","rtg":67,"rtgDelta":0,"horseWt":1191,"horseWtDelta":11,"bestTime":"1.22.42","age":5,"stakes":251100,"ace":false,"days":28,"gear":"CP/H"},
+        {"no":10,"name":"美麗力量","brand":"M055","form":"6","wt":121,"jockey":"潘頓","claim":0,"draw":11,"trainer":"告東尼","rtg":65,"rtgDelta":0,"horseWt":1104,"horseWtDelta":-2,"bestTime":"1.22.93","age":3,"stakes":37200,"ace":true,"days":14,"gear":"TT"},
+        {"no":11,"name":"健康波","brand":"L431","form":"12","wt":120,"jockey":"蔡明紹","claim":0,"draw":4,"trainer":"巫偉傑","rtg":64,"rtgDelta":0,"horseWt":1154,"horseWtDelta":-11,"bestTime":"1.23.27","age":4,"stakes":0,"ace":false,"days":14,"gear":"TT"},
+        {"no":12,"name":"絲王之王","brand":"L521","form":"7/4","wt":120,"jockey":"艾兆禮","claim":0,"draw":7,"trainer":"蔡約翰","rtg":64,"rtgDelta":-1,"horseWt":1128,"horseWtDelta":-1,"bestTime":"1.23.01","age":4,"stakes":111600,"ace":true,"days":14,"gear":""},
+        {"no":13,"name":"手到快來","brand":"L299","form":"6/11","wt":118,"jockey":"希威森","claim":0,"draw":10,"trainer":"桂福特","rtg":62,"rtgDelta":-2,"horseWt":1159,"horseWtDelta":-1,"bestTime":"1.22.32","age":3,"stakes":41000,"ace":true,"days":35,"gear":"TT1"},
+        {"no":14,"name":"川河煌駒","brand":"L081","form":"11/9","wt":117,"jockey":"班德禮","claim":0,"draw":13,"trainer":"方嘉柏","rtg":61,"rtgDelta":-2,"horseWt":1085,"horseWtDelta":-17,"bestTime":"","age":5,"stakes":0,"ace":false,"days":14,"gear":"TT"}
+      ]
+    }
+  ]
+}

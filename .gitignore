@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+dist/*.exe
+dist/HKJCQuant_data/
+HKJCQuant_data/
+data/config.json
+*.old
